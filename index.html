@@ -55,10 +55,10 @@ input[type=text]{width:100%;min-height:48px;font-size:17px;border:2px solid var(
 .q .big{font-size:clamp(24px,6.4vw,34px);line-height:1.3;margin:4px 0 0}
 .q .blank{display:inline-block;min-width:2.2em;border-bottom:4px solid var(--red);color:var(--red)}
 .pic{display:grid;place-items:center;margin:12px auto 0}
-.pic img{max-width:100%;width:auto;max-height:min(36vh,300px);border:2px solid var(--line);border-radius:6px;background:#fff}
-.pic .flag{width:min(260px,76%);border-radius:0}
+.pic img{max-width:100%;width:auto;height:min(36vh,300px);object-fit:contain;border:2px solid var(--line);border-radius:6px;background:#fff}
+.pic .flag{height:min(28vh,190px);border-radius:0}
 .pic svg{width:min(320px,100%);max-height:32vh;fill:var(--blue)}
-.cred a{color:inherit}details .pic{place-items:start;margin:6px 0}details .pic img,details .pic .flag,details .pic svg{max-height:110px;width:auto;max-width:150px}
+.cred a{color:inherit}details .pic{place-items:start;margin:6px 0}details .pic img,details .pic .flag,details .pic svg{height:110px;width:auto;max-width:150px}
 .cred{font-size:13px;margin:6px 0 0}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
 .opts button{min-height:64px;font-size:18px;font-weight:700;line-height:1.25;padding:8px}
@@ -75,9 +75,9 @@ details li{margin-bottom:8px}
 @media(prefers-reduced-motion:no-preference){.hop svg{animation:hop .6s ease-in-out infinite alternate}@keyframes hop{to{transform:translateY(-8px)}}}
 </style></head><body>
 <main id="app"><div class="stage"><h1>상식 퀴즈 대결</h1><p>무대를 준비하고 있어요.</p></div></main>
-<script src="questions.js?v=2"></script>
-<script src="shapes.js?v=2"></script>
-<script src="mqtt.min.js"></script>
-<script src="net.js?v=2"></script>
-<script src="game.js?v=2"></script>
+<script src="questions.js?v=3"></script>
+<script src="shapes.js?v=3"></script>
+<script src="mqtt.min.js?v=3"></script>
+<script src="net.js?v=3"></script>
+<script src="game.js?v=3"></script>
 </body></html>

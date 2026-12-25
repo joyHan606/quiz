@@ -47,13 +47,14 @@ if(!saved.cats)set.cats=Object.keys(CATS);
 let me={cid,name:'',ch:set.ch,gid:null,a:null};
 let G=null,room=null,roomState='wait',msg='',key='',t0=0,lost=0,quitAsk=false,hostT=0;
 const seen={}; // 방장: 참가자가 마지막으로 보인 시각
-let missed=[];
+let missed=[],press='';
+const was=new Set; // 방장: 한 번이라도 들어왔던 참가자
 
 /* 남이 보낸 게임 상태는 형식을 확인하고 씁니다 */
 const num=(v,a,b)=>Math.min(b,Math.max(a,Number.isFinite(v)?v:a));
 function cleanP(p){if(!p||typeof p!=='object'||typeof p.cid!=='string')return null;
   return{cid:p.cid.slice(0,16),name:String(p.name||'손님').slice(0,8),ch:num(p.ch,0,7)|0,gid:typeof p.gid==='string'?p.gid.slice(0,16):null,
-    a:p.a&&typeof p.a==='object'?{k:String(p.a.k).slice(0,40),c:num(p.a.c,0,3)|0,ms:num(p.a.ms,0,60000)}:null}}
+    away:p.away?1:0,a:p.a&&typeof p.a==='object'?{k:String(p.a.k).slice(0,40),c:num(p.a.c,0,3)|0,ms:num(p.a.ms,0,60000)}:null}}
 function cleanG(g){if(!g||typeof g!=='object'||typeof g.gid!=='string'||!Array.isArray(g.deck)||!Array.isArray(g.pl)||!['lobby','q','reveal','final','closed'].includes(g.ph))return null;
   const deck=g.deck.filter(i=>QM.has(i)).slice(0,20);if(!deck.length&&g.ph!=='lobby'&&g.ph!=='closed')return null;
   return{gid:g.gid.slice(0,16),host:String(g.host).slice(0,16),ep:num(g.ep,0,1e6)|0,ph:g.ph,n:num(g.n,1,8)|0,cats:(Array.isArray(g.cats)?g.cats:[]).filter(c=>CATS[c]),
@@ -72,12 +73,16 @@ const games=()=>peers().map(p=>cleanG(p.presence.g)).filter(Boolean);
 
 function onRoom(){
   if(isHost()&&G.n>1){
-    const rival=games().find(g=>g.gid===G.gid&&g.ep>G.ep);
-    if(rival){G=rival;store('g',null,1);room.presence({g:null}).catch(()=>{})}else hostSync();
+    const rival=games().find(g=>g.gid===G.gid&&(g.ep>G.ep||g.ep===G.ep&&g.host<cid));
+    if(rival){clearTimeout(hostT);G=rival;store('g',null,1);room.presence({g:null}).catch(()=>{})}else hostSync();
   }else if(me.gid&&(!G||G.n>1)){
     const g=games().filter(g=>g.gid===me.gid).sort((a,b)=>b.ep-a.ep)[0];
-    if(g){lost=0;G=g;if(g.ph==='closed'){leave('방장이 방을 닫았어요.');return}}
-    else if(!lost)lost=Date.now();
+    const away=g&&(g.ph==='q'||g.ph==='reveal')&&others().find(o=>o.cid===g.host)?.away;
+    if(g){G=g;if(g.ph==='closed'){leave('방장이 방을 닫았어요.');return}}
+    if(g&&!away)lost=0;else if(!lost)lost=Date.now();
+    else if(G&&!document.hidden){ // 방장이 사라지거나 다른 앱으로 가면, 남은 사람 중 앞 순서가 저절로 이어받습니다
+      const here=new Set(others().filter(o=>o.gid===G.gid&&!o.away).map(o=>o.cid)),rank=G.pl.filter(p=>p.cid!==G.host&&(p.cid===cid||here.has(p.cid))).findIndex(p=>p.cid===cid);
+      if(rank>=0&&Date.now()-lost>2500+rank*2500){takeOver();return}}
   }
   draw()}
 
@@ -85,8 +90,9 @@ function hostSync(){ // 방장: 입장, 답, 연결 상태 반영
   const now=Date.now(),os=others();let ch=false;
   for(const o of os){if(o.gid!==G.gid)continue;seen[o.cid]=now;
     let p=G.pl.find(x=>x.cid===o.cid);
-    if(!p&&G.ph==='lobby'&&G.pl.length<G.n){const used=G.pl.map(x=>x.ch);
-      p={cid:o.cid,name:o.name,ch:used.includes(o.ch)?[0,1,2,3,4,5,6,7].find(x=>!used.includes(x)):o.ch,s:0,ok:0,d:0,c:-1,add:0,off:0};G.pl.push(p);ch=true}
+    if(!p&&G.pl.length<8&&(G.pl.length<G.n||was.has(o.cid))){ // 게임 도중에도 빈자리나 끊겼던 사람은 받습니다
+      was.add(o.cid);G.n=Math.max(G.n,G.pl.length+1);
+      p={cid:o.cid,name:o.name,ch:o.ch,s:0,ok:0,d:0,c:-1,add:0,off:0};G.pl.push(p);ch=true}
     if(p&&p.off){p.off=0;ch=true}
     if(p&&take(p,o.a))ch=true}
   for(const p of [...G.pl]){if(p.cid===cid)continue;
@@ -114,16 +120,16 @@ function nextQ(){clearTimeout(hostT);
 function reveal(){clearTimeout(hostT);G.ph='reveal';
   for(const p of G.pl){const good=p.d&&G.ord[p.c]===0;p.add=good?100+Math.round(50*Math.max(0,1-(p.ms??1e9)/(G.time*1000))):0;p.s+=p.add;if(good)p.ok++}
   push();const k=qkey(G);hostT=setTimeout(()=>{if(isHost()&&G.ph==='reveal'&&qkey(G)===k)nextQ()},REVEAL)}
-function answer(c){const k=qkey(G);if(G.ph!=='q'||me.a?.k===k||t0+G.time*1000<Date.now())return;
+function answer(c){const k=qkey(G);if(G.ph!=='q'||me.a?.k===k||t0+G.time*1000<Date.now()||!G.pl.some(p=>p.cid===cid))return;
   me.a={k,c,ms:Date.now()-t0};pub();
   if(isHost()){take(G.pl.find(p=>p.cid===cid),me.a);push();checkAll()}else draw()}
 function leave(m=''){clearTimeout(hostT);
   if(isHost()&&G.n>1&&room){const g={...G,ph:'closed'};room.presence({g}).catch(()=>{});setTimeout(()=>{if(!isHost())room.presence({g:null}).catch(()=>{})},3000)}
   G=null;lost=0;quitAsk=false;me.gid=null;me.a=null;msg=m;store('g',null,1);pub();draw()}
-function takeOver(){G.host=cid;G.ep++;lost=0;for(const p of G.pl)seen[p.cid]=Date.now();
+function takeOver(){G.host=cid;G.ep++;lost=0;for(const p of G.pl){seen[p.cid]=Date.now();was.add(p.cid)}
   push();resume()}
 function resume(){ // 새로고침하거나 이어받은 방장: 타이머를 다시 겁니다
-  if(G.ph==='q')hostT=setTimeout(()=>{if(isHost()&&G.ph==='q')reveal()},G.time*1000+1500);
+  if(G.ph==='q')hostT=setTimeout(()=>{if(isHost()&&G.ph==='q')reveal()},Math.max(1500,(t0||Date.now())+G.time*1000+1500-Date.now()));
   if(G.ph==='reveal')hostT=setTimeout(()=>{if(isHost()&&G.ph==='reveal')nextQ()},REVEAL)}
 
 /* ---------- 화면 ---------- */
@@ -134,20 +140,20 @@ const ranked=()=>[...G.pl].sort((a,b)=>b.s-a.s||b.ok-a.ok);
 const place=(p,l)=>l.findIndex(x=>x.s===p.s&&x.ok===p.ok)+1;
 
 function home(){
-  const open=games().filter(g=>g.ph==='lobby'&&g.pl.length<g.n),avail=QS.filter(q=>set.cats.includes(q[1])&&playable(q)).length;
+  const open=games().filter(g=>g.ph!=='closed'&&g.pl.length<g.n),avail=QS.filter(q=>set.cats.includes(q[1])&&playable(q)).length;
   const st=roomState==='on'?'':roomState==='wait'?'<p class="note">다른 휴대폰과 연결하는 중이에요. 잠시만 기다려 주세요.</p>':`<p class="note warn">${window.QUIZ_WEB?'다른 휴대폰과 연결하지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요. 1명 연습은 할 수 있어요.':'이 화면은 다른 휴대폰과 연결할 수 없어요. 초대받은 Claude 계정으로 로그인했는지 확인해 주세요. 1명 연습은 할 수 있어요.'}</p>`;
   return `<div class="stage"><h1>상식 퀴즈 대결</h1><p>각자 휴대폰으로 동시에 풀고, 빨리 맞힐수록 점수가 높아요.</p>${rowOf([0,1,5,7].map((c,i)=>`<div class="seat">${face(c,i%2?'h':'n')}<div class="pod" style="--c:${COL[c]};padding-bottom:${[10,26,18,6][i]}px"><b class="num">?</b></div></div>`).join(''),4)}</div>
   ${msg?`<p class="panel" role="status">${esc(msg)}</p>`:''}
   <section class="panel"><label class="t" for="name">이름</label><input type="text" id="name" maxlength="8" autocomplete="off" placeholder="8자까지" value="${esc(set.name)}">
   <fieldset><legend>캐릭터</legend><div class="picks">${CH.map((n,i)=>`<button class="pick" id="ch-${i}" data-set="ch" data-v="${i}" aria-pressed="${set.ch===i}">${face(i)}${n}</button>`).join('')}</div></fieldset></section>
-  ${open.length?`<section class="panel"><h2>열려 있는 방</h2>${open.map(g=>`<div class="join"><div><b>${esc(g.pl[0]?.name)}의 방</b><br>${g.pl.length}/${g.n}명, ${g.count}문제, ${g.cats.map(c=>CATS[c]).join(', ')}</div><button data-join="${esc(g.gid)}">입장</button></div>`).join('')}</section>`:''}
+  ${open.length?`<section class="panel"><h2>열려 있는 방</h2>${open.map(g=>`<div class="join"><div><b>${esc(g.pl[0]?.name)}의 방</b><br>${g.ph==='lobby'?'':'진행 중, '}${g.pl.length}/${g.n}명, ${g.count}문제, ${g.cats.map(c=>CATS[c]).join(', ')}</div><button data-join="${esc(g.gid)}">입장</button></div>`).join('')}</section>`:''}
   <section class="panel"><h2>새 방 만들기</h2>
   <fieldset><legend>참여 인원</legend>${chips('n',[1,2,3,4,5,6,7,8],set.n,x=>x===1?'1명 연습':x+'명')}</fieldset>
-  <fieldset><legend>퀴즈 분야 (여러 개 선택)</legend>${chips('cats',Object.keys(CATS),set.cats,x=>CATS[x])}</fieldset>
+  <fieldset><legend>퀴즈 분야 (여러 개 선택)</legend>${chips('cats',Object.keys(CATS),set.cats,x=>(set.cats.includes(x)?'✓ ':'')+CATS[x])}<button id="allcats" style="margin-top:8px">${set.cats.length===Object.keys(CATS).length?'모두 해제':'모두 선택'}</button></fieldset>
   <fieldset><legend>문제 수</legend>${chips('count',COUNTS,set.count,x=>x+'문제')}</fieldset>
   <fieldset><legend>문제당 제한 시간</legend>${chips('time',TIMES,set.time,x=>x+'초')}</fieldset>
-  <p class="note">고른 분야에 모두 ${avail}문제가 있어요.</p>${st}</section>
-  <button class="go" id="make" ${set.n>1&&roomState!=='on'?'disabled':''}>${set.n>1?'방 만들기':'연습 시작'}</button>`}
+  <p class="note">${avail?`✓ 표시된 분야에서 나와요. 모두 ${avail}문제예요.`:'분야를 하나 이상 골라 주세요.'}</p>${st}</section>
+  <button class="go" id="make" ${set.n>1&&roomState!=='on'||!avail?'disabled':''}>${set.n>1?'방 만들기':'연습 시작'}</button>`}
 
 function lobby(){const inn=G.pl.some(p=>p.cid===cid),em=G.n-G.pl.length;
   return bar('대기실')+`<div class="stage"><h1>${G.pl.length}/${G.n}명 모였어요</h1><p>${G.count}문제, 문제당 ${G.time}초<br>${G.cats.map(c=>CATS[c]).join(', ')}</p>${rowOf(G.pl.map(p=>seat(p,{mood:'h',sub:p.cid===G.host?'방장':'준비'})).join('')+Array.from({length:em},()=>`<div class="seat empty"><div class="pod"><b>빈자리</b></div></div>`).join(''),G.n)}</div>
@@ -174,17 +180,28 @@ function final(){const l=ranked(),top=l.filter(p=>place(p,l)===1),max=l[0].s||1;
   ${missed.length?`<details open><summary>내가 놓친 문제 ${missed.length}개</summary><ul>${missed.map(i=>QM.get(i)).map(q=>`<li><b>${esc(q[2].replace('( )',q[3]))}</b>${q[1]==='proverb'?'':' '+esc(q[3])}${q[6]?pic(q):'<br>'}${esc(q[5])}</li>`).join('')}</ul></details>`:''}</section>
   ${isHost()?`<button class="go" id="again">${G.n>1?'같은 사람들과 한 판 더':'한 판 더'}</button>`:'<p class="panel">방장이 한 판 더를 누르면 이어서 할 수 있어요.</p>'}`}
 
+/* 화면을 통째로 갈아 끼우면 누르고 있던 버튼이 사라져 선택이 씹힙니다. 바뀐 부분만 고칩니다 */
+function morph(a,b){
+  const N=[...b.childNodes];
+  N.forEach((y,i)=>{const x=a.childNodes[i];
+    if(!x){a.append(y);return}
+    if(x.isEqualNode(y))return;
+    if(x.nodeName!==y.nodeName||(x.id||'')!==(y.id||'')||x.nodeName==='svg'){x.replaceWith(y);return}
+    if(x.nodeType!==1){x.data=y.data;return}
+    for(const t of [...x.attributes])if(!y.hasAttribute(t.name)&&t.name!=='open')x.removeAttribute(t.name);
+    for(const t of y.attributes)if(x.getAttribute(t.name)!==t.value)x.setAttribute(t.name,t.value);
+    morph(x,y)});
+  while(a.childNodes.length>N.length)a.lastChild.remove()}
 let last='';
 function draw(){
-  if(G&&(G.ph==='q'||G.ph==='reveal')&&key!==qkey(G)){key=qkey(G);t0=me.a?.k===key?Date.now()-me.a.ms:Date.now();if(G.i===0)missed=[];scrollTo(0,0)}
+  if(G&&(G.ph==='q'||G.ph==='reveal')&&key!==qkey(G)){key=qkey(G);t0=me.a?.k===key?Date.now()-me.a.ms:Date.now();if(G.i===0)missed=[];scrollTo(0,0);
+    const nx=QM.get(G.deck[G.i+1]),[k,v]=(nx?.[6]||'').split(':');if(k==='photo'||k==='flag')new Image().src=k==='photo'?`photos/${v}.jpg`:`flags/${v}.svg`}
   if(G?.ph==='reveal'){const a=me.a?.k===key?G.ord[me.a.c]:-1,id=G.deck[G.i];if(a!==0&&!missed.includes(id))missed.push(id)}
   const h=!G?(me.gid?`<div class="stage"><h1>방에 들어가는 중</h1></div><p class="panel">방을 찾고 있어요.</p><button class="go" data-act="quit">처음으로</button>`:home()):
-    (lost&&Date.now()-lost>5000?`<section class="panel" role="alert"><b>방장과 연결이 끊겼어요.</b><p>돌아오기를 기다리거나 내가 이어서 진행할 수 있어요.</p><button class="go" id="over">내가 이어서 진행하기</button></section>`:'')
+    (lost&&Date.now()-lost>1500?'<p class="panel" role="status">방장이 자리를 비웠어요. 곧 저절로 이어져요.</p>':'')
     +(G.ph==='lobby'?lobby():G.ph==='final'?final():question());
   if(h===last)return;last=h;
-  const f=document.activeElement,id=f?.id,sel=id==='name'?[f.selectionStart,f.selectionEnd]:0;
-  app.innerHTML=h;
-  if(id){const e=document.getElementById(id);if(e){e.focus({preventScroll:true});if(sel){try{e.setSelectionRange(...sel)}catch{}}}}
+  const t=document.createElement('template');t.innerHTML=h;morph(app,t.content);
   tick()}
 function tick(){const i=document.getElementById('tm');if(!i||G?.ph!=='q')return;
   const r=Math.max(0,1-(Date.now()-t0)/(G.time*1000));i.style.transform=`scaleX(${r})`;if(!r)draw()}
@@ -194,21 +211,26 @@ setInterval(()=>{if(me.gid&&room)onRoom()},1000);
 const save=()=>store('setup',set);
 app.addEventListener('compositionend',e=>{if(e.target.id==='name'){set.name=e.target.value;save()}});
 app.addEventListener('input',e=>{if(e.target.id==='name'){set.name=e.target.value;save();last=''}});
+app.addEventListener('pointerdown',()=>{press=key});
+let gone=false;addEventListener('pagehide',()=>{gone=true});addEventListener('pageshow',()=>{gone=false});
+document.addEventListener('visibilitychange',()=>{if(gone)return;me.away=document.hidden?1:0;pub();if(!document.hidden&&room)onRoom()});
 app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
-  if(d.set){const v=d.set==='cats'?d.v:+d.v;if(d.set==='cats'){set.cats=set.cats.includes(v)?set.cats.filter(x=>x!==v):Object.keys(CATS).filter(x=>x===v||set.cats.includes(x));if(!set.cats.length)set.cats=[v]}else set[d.set]=v;save();draw()}
+  // 문제가 바뀌는 순간의 터치가 다음 문제의 답으로 찍히지 않게 합니다
+  if(d.c!==undefined&&e.detail>0&&(press!==key||Date.now()-t0<250))return;
+  if(d.set){const v=d.set==='cats'?d.v:+d.v;if(d.set==='cats'){set.cats=set.cats.includes(v)?set.cats.filter(x=>x!==v):Object.keys(CATS).filter(x=>x===v||set.cats.includes(x));}else set[d.set]=v;save();draw()}
+  else if(b.id==='allcats'){set.cats=set.cats.length===Object.keys(CATS).length?[]:Object.keys(CATS);save();draw()}
   else if(d.join||b.id==='make'){me.name=set.name.trim().slice(0,8)||CH[set.ch];me.ch=set.ch;msg='';
     if(d.join){me.gid=d.join;me.a=null;pub();onRoom()}else create();scrollTo(0,0)}
   else if(d.c!==undefined)answer(+d.c);
   else if(b.id==='start')start();else if(b.id==='next')nextQ();
   else if(b.id==='again'){if(G.n===1)start();else{G.ph='lobby';G.pl=G.pl.filter(p=>!p.off);push()}}
-  else if(b.id==='over')takeOver();
   else if(b.id==='share'){const url=location.href.split('#')[0];
     if(navigator.share)navigator.share({title:'상식 퀴즈 대결',text:'상식 퀴즈 대결하자! 링크를 열고 열려 있는 방에 입장해.',url}).catch(()=>{});
     else navigator.clipboard?.writeText(url).then(()=>{b.textContent='링크를 복사했어요'},()=>{b.textContent=url})}
   else if(d.act==='ask'){quitAsk=true;draw()}else if(d.act==='stay'){quitAsk=false;draw()}else if(d.act==='quit')leave()});
 
 /* 새로고침해도 하던 게임으로 돌아옵니다 */
-{const m=cleanP(store('me',undefined,1));if(m&&m.cid===cid&&m.gid){me=m;const g=cleanG(store('g',undefined,1));
+{const m=cleanP(store('me',undefined,1));if(m&&m.cid===cid&&m.gid){me=m;me.away=0;const g=cleanG(store('g',undefined,1));
   if(g&&g.gid===m.gid&&g.host===cid&&g.ph!=='closed'){G=g;resume()}else lost=Date.now()}}
 draw();
 (async()=>{let r=null;try{r=await window.claude?.use('room')}catch{}

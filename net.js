@@ -12,7 +12,8 @@ const fire=()=>{if(!q)q=setTimeout(()=>{q=0;for(const f of lsP)f({peers:snap()})
 const enc=o=>JSON.stringify(o);
 const cs=HOSTS.map(h=>mqtt.connect(h,{clientId:'q'+id+Math.random().toString(36).slice(2,6),keepalive:20,reconnectPeriod:2000,connectTimeout:8000,clean:true,
   will:{topic:BASE+id,payload:enc({bye:1}),qos:1}}));
-const send=o=>{const m=enc(o);for(const c of cs)if(c.connected)c.publish(BASE+id,m,{qos:1})};
+let bye=false;
+const send=o=>{if(bye)return;const m=enc(o);for(const c of cs)if(c.connected)c.publish(BASE+id,m,{qos:1})};
 const tell=hi=>send({p:mine,n:++n,b:born,hi});
 const conn=()=>{const u=cs.some(c=>c.connected);if(u!==up){up=u;for(const f of lsC)f(u)}};
 for(const c of cs){
@@ -35,8 +36,8 @@ for(const c of cs){
     if(m.hi)setTimeout(tell,Math.random()*200);
     if(!same)fire()})}
 setInterval(()=>{tell();let ch=false;for(const[k,v]of P)if(Date.now()-v.t>GONE){P.delete(k);ch=true}if(ch)fire()},BEAT);
-addEventListener('pagehide',()=>send({bye:1,now:1}));
-addEventListener('pageshow',e=>{if(e.persisted)tell(1)});
+addEventListener('pagehide',()=>{send({bye:1,now:1});bye=true});
+addEventListener('pageshow',e=>{bye=false;if(e.persisted)tell(1)});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){for(const c of cs)if(!c.connected)c.reconnect();tell(1)}});
 const room={presence:async x=>{const o={...mine,...x};for(const k in o)if(o[k]===null)delete o[k];const ch=enc(o)!==enc(mine);mine=JSON.parse(enc(o));if(ch){tell();fire()}},
   peers:snap,onPeers:f=>{lsP.push(f);fire()},onConnection:f=>{lsC.push(f);if(up)f(true);else setTimeout(()=>{if(!up)f(false)},0)},connected:()=>up};
