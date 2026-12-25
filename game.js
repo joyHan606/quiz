@@ -178,6 +178,7 @@ function question(){const q=QM.get(G.deck[G.i]),k=qkey(G),R=G.ph==='reveal',mine
 function final(){const l=ranked(),top=l.filter(p=>place(p,l)===1),max=l[0].s||1;
   return bar('결과')+`<div class="stage"><h1>${G.pl.length===1?`${G.deck.length}문제 중 ${l[0].ok}개 정답`:top.length>1?'공동 우승!':esc(iga(top[0].name))+' 우승!'}</h1>${rowOf(G.pl.map(p=>{const r=place(p,l);return seat(p,{cls:r===1?'hop':'',mood:r===1?'h':'n',h:8+Math.round(80*p.s/max),sub:G.pl.length>1?`<span class="num">${r}등</span>`:''})}).join(''),G.pl.length)}</div>
   <section class="panel"><ol class="rank">${l.map(p=>`<li>${face(p.ch)}<b>${esc(p.name)}</b><span>${p.ok}개 정답</span><span class="num">${p.s}점</span></li>`).join('')}</ol>
+  ${G.pl.length>1&&window.QUIZ_MEMBER?.gain()?`<p role="status"><b>${esc(window.QUIZ_MEMBER.gain())}</b></p>`:''}
   ${missed.length?`<details open><summary>내가 놓친 문제 ${missed.length}개</summary><ul>${missed.map(i=>QM.get(i)).map(q=>`<li><b>${esc(q[2].replace('( )',q[3]))}</b>${q[1]==='proverb'?'':' '+esc(q[3])}${q[6]?pic(q):'<br>'}${esc(q[5])}</li>`).join('')}</ul></details>`:''}</section>
   ${isHost()?`<button class="go" id="again">${G.n>1?'같은 사람들과 한 판 더':'한 판 더'}</button>`:'<p class="panel">방장이 한 판 더를 누르면 이어서 할 수 있어요.</p>'}`}
 

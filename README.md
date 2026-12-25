@@ -15,4 +15,4 @@
 
 ## 회원 기능 (Supabase)
 
-`db/schema.sql`을 Supabase 프로젝트에 적용하고 `config.js`에 프로젝트 주소와 공개용(publishable) 키를 넣으면 켜집니다. 비어 있으면 회원 화면은 나타나지 않습니다. secret 키와 service_role 키는 저장소에 넣지 마세요. `supabase.js`는 supabase-js 2.120.0(MIT)입니다.
+`db/schema.sql`과 `db/002_naegong.sql`을 차례로 Supabase 프로젝트에 적용하고 `config.js`에 프로젝트 주소와 공개용(publishable) 키를 넣으면 켜집니다. 비어 있으면 회원 화면은 나타나지 않습니다. secret 키와 service_role 키는 저장소에 넣지 마세요. `supabase.js`는 supabase-js 2.120.0(MIT)입니다.
