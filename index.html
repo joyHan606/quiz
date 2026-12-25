@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>상식 퀴즈 대결</title>
+<meta name="description" content="각자 휴대폰으로 같은 링크를 열어 동시에 겨루는 상식 퀴즈 게임">
+<meta property="og:title" content="상식 퀴즈 대결"><meta property="og:description" content="링크를 열고 이름만 적으면 바로 대결할 수 있어요.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffcf24,#16235c);--ray:light-dark(#ffdc58,#1d2d72);--ink:light-dark(#1b1712,#fff8e1);--card:light-dark(#fffdf5,#0e1740);
+--line:light-dark(#1b1712,#fff8e1);--soft:light-dark(#f4ead0,#22307a);--blue:light-dark(#1f45d1,#8fb0ff);--red:light-dark(#d9301f,#ff8674);--green:light-dark(#0b7a43,#6fe0a2);--go:#1f45d1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,.num,.big{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,9vw,52px)}h2{font-size:22px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border:2px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px}
+button:disabled{cursor:default;opacity:.55}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.go{background:var(--go);color:#fff;border-color:var(--line);font-weight:700;font-size:18px;min-height:54px;width:100%;box-shadow:0 4px 0 var(--line)}
+.go:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+main{max-width:720px;margin:auto;padding:0 16px 32px}
+/* 무대 */
+.stage{position:relative;overflow:hidden;margin:0 -16px;padding:22px 16px 0;text-align:center;background:repeating-conic-gradient(from 0deg at 50% 100%,var(--ray) 0 9deg,transparent 9deg 18deg)}
+.stage p{margin:6px 0 0}
+.floor{height:16px;margin:0 -16px;border-block:2px solid var(--line);background:repeating-linear-gradient(90deg,#d9301f 0 22px,#fff 22px 32px,#1f45d1 32px 54px,#ffcf24 54px 64px,#0b7a43 64px 86px,#fff 86px 96px)}
+.row{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-top:14px}
+.seat{flex:1 1 0;max-width:104px;text-align:center}
+.seat svg,.pick svg{display:block;width:100%;max-width:92px;margin:auto}
+.pod{border:2px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;background:var(--c,var(--card));color:#1b1712;padding:5px 2px 8px;font-size:14px;line-height:1.25}
+.pod b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pod .num{font-size:20px}
+.empty{opacity:.5}.empty .pod{background:var(--soft);color:var(--ink);border-style:dashed}
+.off{opacity:.4}
+.many .pod{font-size:13px}.many .num{font-size:17px}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px 16px;margin-top:16px}
+.panel+.go,.go+.go{margin-top:16px}
+fieldset{border:0;padding:0;margin:20px 0 0}legend,label.t{font-weight:700;padding:0;margin-bottom:8px;display:block}
+input[type=text]{width:100%;min-height:48px;font-size:17px;border:2px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.pick{padding:6px 4px;font-size:14px}.pick svg{max-width:58px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{flex:1 0 auto;min-width:48px}
+[aria-pressed=true]{background:var(--go);color:#fff;font-weight:700}
+.note{font-size:14px;margin:10px 0 0}.warn{color:var(--red);font-weight:700}
+.join{display:flex;align-items:center;gap:12px;margin-top:10px}.join div{flex:1}.join button{background:var(--go);color:#fff;font-weight:700}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 0;font-size:15px}.bar span{flex:1}
+.bar button{min-height:44px;font-size:14px;padding:4px 12px}
+/* 문제 */
+.time{height:16px;border:2px solid var(--line);border-radius:9px;background:var(--card);overflow:hidden}
+.time i{display:block;height:100%;background:var(--red);width:100%;transform-origin:left}
+.q{text-align:center;padding:20px 16px;margin-top:10px}
+.q .big{font-size:clamp(24px,6.4vw,34px);line-height:1.3;margin:4px 0 0}
+.q .blank{display:inline-block;min-width:2.2em;border-bottom:4px solid var(--red);color:var(--red)}
+.pic{display:grid;place-items:center;margin:12px auto 0}
+.pic img{max-width:100%;width:auto;max-height:min(36vh,300px);border:2px solid var(--line);border-radius:6px;background:#fff}
+.pic .flag{width:min(260px,76%);border-radius:0}
+.pic svg{width:min(320px,100%);max-height:32vh;fill:var(--blue)}
+.cred a{color:inherit}details .pic{place-items:start;margin:6px 0}details .pic img,details .pic .flag,details .pic svg{max-height:110px;width:auto;max-width:150px}
+.cred{font-size:13px;margin:6px 0 0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.opts button{min-height:64px;font-size:18px;font-weight:700;line-height:1.25;padding:8px}
+.opts .mine{background:var(--go);color:#fff;opacity:1}
+.opts .ok{background:#0b7a43;color:#fff;opacity:1}
+.opts .no{background:#d9301f;color:#fff;opacity:1}
+.res{margin-top:12px}.res .big{font-size:26px}.res p{margin:6px 0 0}
+.rank{list-style:none;margin:0;padding:0}
+.rank li{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--soft)}
+.rank svg{width:42px;flex:none}.rank b{flex:1}.rank .num{font-size:22px}
+details{margin-top:16px}summary{cursor:pointer;min-height:44px;font-weight:700;display:flex;align-items:center}
+details li{margin-bottom:8px}
+@media(min-width:640px){.picks{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.hop svg{animation:hop .6s ease-in-out infinite alternate}@keyframes hop{to{transform:translateY(-8px)}}}
+</style></head><body>
+<main id="app"><div class="stage"><h1>상식 퀴즈 대결</h1><p>무대를 준비하고 있어요.</p></div></main>
+<script src="questions.js"></script>
+<script src="shapes.js"></script>
+<script src="mqtt.min.js"></script>
+<script src="net.js"></script>
+<script src="game.js"></script>
+</body></html>
