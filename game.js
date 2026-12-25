@@ -146,6 +146,7 @@ function home(){
   ${msg?`<p class="panel" role="status">${esc(msg)}</p>`:''}
   <section class="panel"><label class="t" for="name">이름</label><input type="text" id="name" maxlength="8" autocomplete="off" placeholder="8자까지" value="${esc(set.name)}">
   <fieldset><legend>캐릭터</legend><div class="picks">${CH.map((n,i)=>`<button class="pick" id="ch-${i}" data-set="ch" data-v="${i}" aria-pressed="${set.ch===i}">${face(i)}${n}</button>`).join('')}</div></fieldset></section>
+  ${window.QUIZ_MEMBER?window.QUIZ_MEMBER.panel():''}
   ${open.length?`<section class="panel"><h2>열려 있는 방</h2>${open.map(g=>`<div class="join"><div><b>${esc(g.pl[0]?.name)}의 방</b><br>${g.ph==='lobby'?'':'진행 중, '}${g.pl.length}/${g.n}명, ${g.count}문제, ${g.cats.map(c=>CATS[c]).join(', ')}</div><button data-join="${esc(g.gid)}">입장</button></div>`).join('')}</section>`:''}
   <section class="panel"><h2>새 방 만들기</h2>
   <fieldset><legend>참여 인원</legend>${chips('n',[1,2,3,4,5,6,7,8],set.n,x=>x===1?'1명 연습':x+'명')}</fieldset>
@@ -192,11 +193,13 @@ function morph(a,b){
     for(const t of y.attributes)if(x.getAttribute(t.name)!==t.value)x.setAttribute(t.name,t.value);
     morph(x,y)});
   while(a.childNodes.length>N.length)a.lastChild.remove()}
-let last='';
+let last='',done='';
 function draw(){
   if(G&&(G.ph==='q'||G.ph==='reveal')&&key!==qkey(G)){key=qkey(G);t0=me.a?.k===key?Date.now()-me.a.ms:Date.now();if(G.i===0)missed=[];scrollTo(0,0);
     const nx=QM.get(G.deck[G.i+1]),[k,v]=(nx?.[6]||'').split(':');if(k==='photo'||k==='flag')new Image().src=k==='photo'?`photos/${v}.jpg`:`flags/${v}.svg`}
   if(G?.ph==='reveal'){const a=me.a?.k===key?G.ord[me.a.c]:-1,id=G.deck[G.i];if(a!==0&&!missed.includes(id))missed.push(id)}
+  if(G?.ph==='final'&&G.pl.length>1&&done!==G.gid+'.'+G.r){done=G.gid+'.'+G.r;const l=ranked(),p=l.find(x=>x.cid===cid);
+    if(p)window.QUIZ_MEMBER?.result({game_id:done,score:p.s,correct:p.ok,total:G.deck.length,place:place(p,l),players:l.length})}
   const h=!G?(me.gid?`<div class="stage"><h1>방에 들어가는 중</h1></div><p class="panel">방을 찾고 있어요.</p><button class="go" data-act="quit">처음으로</button>`:home()):
     (lost&&Date.now()-lost>1500?'<p class="panel" role="status">방장이 자리를 비웠어요. 곧 저절로 이어져요.</p>':'')
     +(G.ph==='lobby'?lobby():G.ph==='final'?final():question());
@@ -215,6 +218,7 @@ app.addEventListener('pointerdown',()=>{press=key});
 let gone=false;addEventListener('pagehide',()=>{gone=true});addEventListener('pageshow',()=>{gone=false});
 document.addEventListener('visibilitychange',()=>{if(gone)return;me.away=document.hidden?1:0;pub();if(!document.hidden&&room)onRoom()});
 app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+  if(d.m){window.QUIZ_MEMBER?.act(d.m);return}
   // 문제가 바뀌는 순간의 터치가 다음 문제의 답으로 찍히지 않게 합니다
   if(d.c!==undefined&&e.detail>0&&(press!==key||Date.now()-t0<250))return;
   if(d.set){const v=d.set==='cats'?d.v:+d.v;if(d.set==='cats'){set.cats=set.cats.includes(v)?set.cats.filter(x=>x!==v):Object.keys(CATS).filter(x=>x===v||set.cats.includes(x));}else set[d.set]=v;save();draw()}
@@ -228,6 +232,11 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dis
     if(navigator.share)navigator.share({title:'상식 퀴즈 대결',text:'상식 퀴즈 대결하자! 링크를 열고 열려 있는 방에 입장해.',url}).catch(()=>{});
     else navigator.clipboard?.writeText(url).then(()=>{b.textContent='링크를 복사했어요'},()=>{b.textContent=url})}
   else if(d.act==='ask'){quitAsk=true;draw()}else if(d.act==='stay'){quitAsk=false;draw()}else if(d.act==='quit')leave()});
+
+app.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='mform')window.QUIZ_MEMBER?.submit(e.target)});
+/* 회원 기능(member.js)이 쓰는 연결점 */
+window.QUIZ_GAME={draw,face,who:()=>({name:set.name.trim().slice(0,8)||CH[set.ch],ch:set.ch}),
+  set(n,c){set.name=String(n).slice(0,8);set.ch=num(c,0,7)|0;save();const i=document.getElementById('name');if(i&&document.activeElement!==i)i.value=set.name;draw()}};
 
 /* 새로고침해도 하던 게임으로 돌아옵니다 */
 {const m=cleanP(store('me',undefined,1));if(m&&m.cid===cid&&m.gid){me=m;me.away=0;const g=cleanG(store('g',undefined,1));

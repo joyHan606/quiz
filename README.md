@@ -12,3 +12,7 @@
 - 국기: [flag-icons](https://github.com/lipis/flag-icons) (MIT)
 - 나라 윤곽: Natural Earth (퍼블릭 도메인), [world-atlas](https://github.com/topojson/world-atlas)
 - 통신: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT)
+
+## 회원 기능 (Supabase)
+
+`db/schema.sql`을 Supabase 프로젝트에 적용하고 `config.js`에 프로젝트 주소와 공개용(publishable) 키를 넣으면 켜집니다. 비어 있으면 회원 화면은 나타나지 않습니다. secret 키와 service_role 키는 저장소에 넣지 마세요. `supabase.js`는 supabase-js 2.120.0(MIT)입니다.
