@@ -41,7 +41,7 @@ const ok=(v,list,d)=>list.includes(v)?v:d;
 const set={name:typeof saved.name==='string'?saved.name.slice(0,8):'',ch:ok(saved.ch,[0,1,2,3,4,5,6,7],Math.random()*8|0),n:ok(saved.n,[1,2,3,4,5,6,7,8],4),
   cats:(Array.isArray(saved.cats)?saved.cats:[]).filter(c=>CATS[c]),count:ok(saved.count,COUNTS,10),time:ok(saved.time,TIMES,15)};
 // 분야가 새로 생기면 예전에 저장한 선택에 더해 줍니다
-for(const c of Object.keys(CATS))if(!(Array.isArray(saved.known)?saved.known:[]).includes(c)&&!set.cats.includes(c)&&(saved.known||c==='ent'||c==='bible'))set.cats.push(c);
+for(const c of Object.keys(CATS))if(!(Array.isArray(saved.known)?saved.known:[]).includes(c)&&!set.cats.includes(c)&&(saved.known||['ent','bible','politics','economy'].includes(c)))set.cats.push(c);
 set.known=Object.keys(CATS);
 if(!saved.cats)set.cats=Object.keys(CATS);
 let me={cid,name:'',ch:set.ch,gid:null,a:null};
