@@ -55,9 +55,12 @@ const num=(v,a,b)=>Math.min(b,Math.max(a,Number.isFinite(v)?v:a));
 function cleanP(p){if(!p||typeof p!=='object'||typeof p.cid!=='string')return null;
   return{cid:p.cid.slice(0,16),name:String(p.name||'손님').slice(0,8),ch:num(p.ch,0,7)|0,gid:typeof p.gid==='string'?p.gid.slice(0,16):null,
     away:p.away?1:0,a:p.a&&typeof p.a==='object'?{k:String(p.a.k).slice(0,40),c:num(p.a.c,0,3)|0,ms:num(p.a.ms,0,60000)}:null}}
+const fresh=()=>{const t=+sessionStorage.getItem('quiz.fresh')||0;if(Date.now()-t<6e4)return;sessionStorage.setItem('quiz.fresh',Date.now());location.reload()};
 function cleanG(g){if(!g||typeof g!=='object'||typeof g.gid!=='string'||!Array.isArray(g.deck)||!Array.isArray(g.pl)||!['lobby','q','reveal','final','closed'].includes(g.ph))return null;
+  // 방장에게 내가 아직 못 받은 새 문제가 있으면 문제 순서가 어긋나므로, 새로고침해서 받아 옵니다
+  if((num(g.b,0,1e5)>QS.length||g.deck.some(i=>!QM.has(i)))&&g.pl.some(p=>p?.cid===cid)){fresh();if(g.ph!=='lobby')return null}
   const deck=g.deck.filter(i=>QM.has(i)).slice(0,20);if(!deck.length&&g.ph!=='lobby'&&g.ph!=='closed')return null;
-  return{gid:g.gid.slice(0,16),host:String(g.host).slice(0,16),ep:num(g.ep,0,1e6)|0,ph:g.ph,n:num(g.n,1,8)|0,cats:(Array.isArray(g.cats)?g.cats:[]).filter(c=>CATS[c]),
+  return{b:num(g.b,0,1e5)|0,gid:g.gid.slice(0,16),host:String(g.host).slice(0,16),ep:num(g.ep,0,1e6)|0,ph:g.ph,n:num(g.n,1,8)|0,cats:(Array.isArray(g.cats)?g.cats:[]).filter(c=>CATS[c]),
     count:ok(g.count,COUNTS,10),time:ok(g.time,TIMES,15),deck,i:num(g.i,0,Math.max(0,deck.length-1))|0,r:num(g.r,0,1e6)|0,
     ord:Array.isArray(g.ord)&&[0,1,2,3].every(x=>g.ord.includes(x))&&g.ord.length===4?g.ord:[0,1,2,3],
     pl:g.pl.slice(0,8).map(p=>({cid:String(p?.cid).slice(0,16),name:String(p?.name||'손님').slice(0,8),ch:num(p?.ch,0,7)|0,s:num(p?.s,0,1e5)|0,ok:num(p?.ok,0,99)|0,d:p?.d?1:0,c:Number.isInteger(p?.c)?num(p.c,-1,3):-1,add:num(p?.add,0,999)|0,off:p?.off?1:0}))}}
@@ -110,7 +113,7 @@ function makeDeck(cats,count){
   store('past',[...past.filter(x=>!deck.includes(x)),...deck].slice(-200));return deck}
 const playable=q=>!q[6]?.startsWith('photo:')||!!PHOTO_CREDITS[q[6].slice(6)];
 function create(){
-  const n=set.n;G={gid:rid(),host:cid,ep:0,ph:'lobby',n,cats:[...set.cats],count:set.count,time:set.time,deck:[],i:0,r:0,ord:[0,1,2,3],pl:[{cid,name:me.name,ch:set.ch,s:0,ok:0,d:0,c:-1,add:0,off:0}]};
+  const n=set.n;G={b:QS.length,gid:rid(),host:cid,ep:0,ph:'lobby',n,cats:[...set.cats],count:set.count,time:set.time,deck:[],i:0,r:0,ord:[0,1,2,3],pl:[{cid,name:me.name,ch:set.ch,s:0,ok:0,d:0,c:-1,add:0,off:0}]};
   me.gid=G.gid;me.a=null;pub();if(n===1)start();else push()}
 function start(){G.deck=makeDeck(G.cats,G.count);G.i=-1;G.r++;for(const p of G.pl){p.s=0;p.ok=0}nextQ()}
 function nextQ(){clearTimeout(hostT);
