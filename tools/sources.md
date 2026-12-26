@@ -143,3 +143,10 @@
 - 1136 2026년 2월 오픈AI가 미국 챗GPT에서 시험하기 시작한 것은? → 광고: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
 - 1137 2026년 12월 21일 앤트로픽이 내놓은 새 모델 두 가지는? → 오퍼스 5.6과 소넷 5.6: https://zdnet.co.kr/view/?no=20261222094537
 - 1138 AI에게 일을 맡기면 스스로 계획하고 도구를 써서 끝내는 AI를 부르는 말은? → AI 에이전트: https://www.etnews.com/20261224000254 , https://leadershipinchange.com/p/top-50-ai-stories-2026
+
+## bank.js (번호 20001부터)
+
+- 인물, 작품, 기업, 도시, 문화유산 등의 문제: 한국어 위키백과 문서 목록과 위키데이터 값(CC0)으로 만들고 형식과 중복을 검사했습니다. 2026-12-26에 받은 자료입니다.
+- 나라의 넓이, 국경, 통화, 공용어: world-countries(ODbL), 우리말 이름은 유니코드 CLDR.
+- 국기 그림 일부: flag-icons (MIT License, Copyright (c) 2013 Panayiotis Lipiridis).
+- AI, 과학, 역사, 낱말, 스포츠, 문학 등 손으로 쓴 문제는 문제마다 출처를 따로 대조하지 않았습니다. 틀린 곳을 찾으면 번호는 두고 내용만 고칩니다.
