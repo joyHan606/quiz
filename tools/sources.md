@@ -156,6 +156,7 @@
 - 유래와 뒷이야기 2차 (번호 31090~31126, 스포츠·정치·역사·과학): 한국어 위키백과의 문제에 나온 이름의 문서(해트트릭, 마라톤, 재키 로빈슨, 딕 포스버리, 투우, 부부젤라, 컬링, 농구, 올림픽 성화, 올림픽 줄다리기, 레임덕, 좌파, 악법도 법이다, 영국 하원 의장, 노벨 평화상, 헨드릭 하멜, 직지심체요절, 무령왕릉, 조선왕조실록, 김치, 조선 세종, 백년 전쟁, 아이작 뉴턴, 음펨바 효과, 레일리 산란, 비행운, 낙타, 카멜레온, 테트로도톡신, 북두칠성, 뢴트겐, 백신 등), 영어 위키백과(Ken Aston, Nadia Comăneci, Miranda v. Arizona, Pencil)
 - 유래와 뒷이야기 3차 (번호 31127~31218, 우리말·문화·경제·역사·과학·지역·인물): 한국어 위키백과의 문제에 나온 이름의 문서(배수진은 한신, 오감도는 이상, 조삼모사는 '조삼모사 (만화)', 쇼팽의 심장은 '성십자가 성당 (바르샤바)'), 영어 위키백과(Cardigan, Denim, BWV 211, The Little Prince, The Final Problem, Jørn Utzon, Barcode, Diners Club, Urinal target, The More The Better, Schabowski, Ten percent of the brain myth, Lifeboats of the Titanic, Florence Nightingale, Astronomy on Mars)
 - 유래와 뒷이야기 4차 (번호 31219~31272, 과학·역사·지역·문화·경제): 한국어 위키백과의 문제에 나온 이름의 문서, 영어 위키백과(Agatha Christie, Nobel Memorial Prize in Economic Sciences, The Little Mermaid (statue), Polymer banknote, Penny Black)
+- AI와 분야별 뉴스 1차 (번호 31273~31326): 한국어 위키백과의 문제에 나온 이름의 문서(엔비디아, 젠슨 황, 찰스 배비지, 로트피 자데, 기획예산처, 국민주권의 날, 트리니티항공, 앤디 버넘, 오르반 빅토르, 소말릴란드, 2026년 FIFA 월드컵, 2029년 동계 아시안 게임, 낸시 로먼, 엄흥도, 자격루 등), 영어 위키백과(2026 in artificial intelligence 등), 잠수교: https://mediahub.seoul.go.kr/archives/2019683
 - 성경 문제(501~535): 한국어 위키백과의 인물 문서와 대조
 
 ## questions.js 처음 문제 (번호 1~938)
