@@ -149,6 +149,7 @@ function home(){
   ${msg?`<p class="panel" role="status">${esc(msg)}</p>`:''}
   <section class="panel"><label class="t" for="name">이름</label><input type="text" id="name" maxlength="8" autocomplete="off" placeholder="8자까지" value="${esc(set.name)}">
   <fieldset><legend>캐릭터</legend><div class="picks">${CH.map((n,i)=>`<button class="pick" id="ch-${i}" data-set="ch" data-v="${i}" aria-pressed="${set.ch===i}">${face(i)}${n}</button>`).join('')}</div></fieldset></section>
+  ${window.QUIZ_WEB?'<a class="study" href="study.html"><b>퀴즈 공부하기</b><span>나올 문제를 미리 보고 외워요</span></a>':''}
   ${window.QUIZ_MEMBER?window.QUIZ_MEMBER.panel():''}
   ${open.length?`<section class="panel"><h2>열려 있는 방</h2>${open.map(g=>`<div class="join"><div><b>${esc(g.pl[0]?.name)}의 방</b><br>${g.ph==='lobby'?'':'진행 중, '}${g.pl.length}/${g.n}명, ${g.count}문제, ${g.cats.map(c=>CATS[c]).join(', ')}</div><button data-join="${esc(g.gid)}">입장</button></div>`).join('')}</section>`:''}
   <section class="panel"><h2>새 방 만들기</h2>
@@ -201,7 +202,8 @@ let last='',done='';
 function draw(){
   if(G&&(G.ph==='q'||G.ph==='reveal')&&key!==qkey(G)){key=qkey(G);t0=me.a?.k===key?Date.now()-me.a.ms:Date.now();if(G.i===0)missed=[];scrollTo(0,0);
     const nx=QM.get(G.deck[G.i+1]),[k,v]=(nx?.[6]||'').split(':');if(k==='photo'||k==='flag')new Image().src=k==='photo'?`photos/${v}.jpg`:`flags/${v}.svg`}
-  if(G?.ph==='reveal'){const a=me.a?.k===key?G.ord[me.a.c]:-1,id=G.deck[G.i];if(a!==0&&!missed.includes(id))missed.push(id)}
+  if(G?.ph==='reveal'){const a=me.a?.k===key?G.ord[me.a.c]:-1,id=G.deck[G.i];if(a!==0&&!missed.includes(id)){missed.push(id);
+    if(G.pl.some(p=>p.cid===cid))store('study',{...store('study'),[id]:2})}} // 틀린 문제는 공부 페이지(study.html)의 '헷갈린 문제'에 모입니다
   if(G?.ph==='final'&&G.pl.length>1&&done!==G.gid+'.'+G.r){done=G.gid+'.'+G.r;const l=ranked(),p=l.find(x=>x.cid===cid);
     if(p)window.QUIZ_MEMBER?.result({game_id:done,score:p.s,correct:p.ok,total:G.deck.length,place:place(p,l),players:l.length})}
   const h=!G?(me.gid?`<div class="stage"><h1>방에 들어가는 중</h1></div><p class="panel">방을 찾고 있어요.</p><button class="go" data-act="quit">처음으로</button>`:home()):
