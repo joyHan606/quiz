@@ -3,6 +3,7 @@
    - 모든 기기는 자기 정보 p = {cid, 이름, 캐릭터, 들어간 방, 답} 을 내보냅니다.
    - 방장 기기만 게임 상태 g 를 내보내고 채점합니다. 다른 기기는 g 를 그대로 그립니다.
    - 방장이 나가면 남은 사람이 epoch 를 올려 이어받을 수 있습니다. */
+const NEWS=['ai','np','ne','news','nw','nc','ns','nt'];
 const CATS=window.CATS,QS=window.QUESTIONS,QM=new Map(QS.map(q=>[q[0],q])),app=document.getElementById('app');
 const CH=['호랑이','토끼','곰','여우','돼지','거북이','까치','용'];
 const COL=['#ff9a3d','#ffb3c7','#d9a878','#ff7f6b','#ffc2d4','#8fd694','#a9c4ff','#7fdcd0'];
@@ -154,7 +155,7 @@ function home(){
   ${open.length?`<section class="panel"><h2>열려 있는 방</h2>${open.map(g=>`<div class="join"><div><b>${esc(g.pl[0]?.name)}의 방</b><br>${g.ph==='lobby'?'':'진행 중, '}${g.pl.length}/${g.n}명, ${g.count}문제, ${g.cats.map(c=>CATS[c]).join(', ')}</div><button data-join="${esc(g.gid)}">입장</button></div>`).join('')}</section>`:''}
   <section class="panel"><h2>새 방 만들기</h2>
   <fieldset><legend>참여 인원</legend>${chips('n',[1,2,3,4,5,6,7,8],set.n,x=>x===1?'1명 연습':x+'명')}</fieldset>
-  <fieldset><legend>퀴즈 분야 (여러 개 선택)</legend>${chips('cats',Object.keys(CATS),set.cats,x=>(set.cats.includes(x)?'✓ ':'')+CATS[x])}<button id="allcats" style="margin-top:8px">${set.cats.length===Object.keys(CATS).length?'모두 해제':'모두 선택'}</button></fieldset>
+  <fieldset><legend>퀴즈 분야 (여러 개 선택)</legend>${[['최신 소식',NEWS],['상식',Object.keys(CATS).filter(c=>!NEWS.includes(c))]].map(([t,l],i)=>`<div class="grp"><b>${t}</b><button data-grp="${i}">${l.every(c=>set.cats.includes(c))?'모두 해제':'모두 선택'}</button></div>${chips('cats',l,set.cats,x=>(set.cats.includes(x)?'✓ ':'')+CATS[x].replace('뉴스: ',''))}`).join('')}</fieldset>
   <fieldset><legend>문제 수</legend>${chips('count',COUNTS,set.count,x=>x+'문제')}</fieldset>
   <fieldset><legend>문제당 제한 시간</legend>${chips('time',TIMES,set.time,x=>x+'초')}</fieldset>
   <p class="note">${avail?`✓ 표시된 분야에서 나와요. 모두 ${avail}문제예요.`:'분야를 하나 이상 골라 주세요.'}</p>${st}</section>
@@ -228,7 +229,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dis
   // 문제가 바뀌는 순간의 터치가 다음 문제의 답으로 찍히지 않게 합니다
   if(d.c!==undefined&&e.detail>0&&(press!==key||Date.now()-t0<250))return;
   if(d.set){const v=d.set==='cats'?d.v:+d.v;if(d.set==='cats'){set.cats=set.cats.includes(v)?set.cats.filter(x=>x!==v):Object.keys(CATS).filter(x=>x===v||set.cats.includes(x));}else set[d.set]=v;save();draw()}
-  else if(b.id==='allcats'){set.cats=set.cats.length===Object.keys(CATS).length?[]:Object.keys(CATS);save();draw()}
+  else if(d.grp){const l=Object.keys(CATS).filter(c=>NEWS.includes(c)===(d.grp==='0')),all=l.every(c=>set.cats.includes(c));set.cats=Object.keys(CATS).filter(c=>l.includes(c)?!all:set.cats.includes(c));save();draw()}
   else if(d.join||b.id==='make'){me.name=set.name.trim().slice(0,8)||CH[set.ch];me.ch=set.ch;msg='';
     if(d.join){me.gid=d.join;me.a=null;pub();onRoom()}else create();scrollTo(0,0)}
   else if(d.c!==undefined)answer(+d.c);

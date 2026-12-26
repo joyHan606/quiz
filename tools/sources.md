@@ -12,3 +12,134 @@
 - 1008 2026년 12월 세상을 떠난, 영화 《황야의 무법자》의 주연 배우는? → 클린트 이스트우드: https://www.hankyung.com/article/2026122377547 , https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96
 - 1009 2027년 정미년은 '붉은 ( )의 해'입니다. 빈칸에 들어갈 동물은? → 양: https://www.ajunews.com/view/20261222163050139 , https://www.digitaltoday.co.kr/news/articleView.html?idxno=717614
 - 1010 2026년 여름에 유행한 홍콩식 디저트 '양즈깐루'에 듬뿍 넣는 과일은? → 망고: https://www.hankyung.com/article/202607243837g , https://m.ekn.kr/view.php?key=20260817024563351
+
+## 2026-12-26
+
+- 1011 2026년 6월 3일 지방선거는 몇 번째 전국동시지방선거였을까? → 제9회: https://en.wikipedia.org/wiki/2026_South_Korean_local_elections
+- 1012 2026년 지방선거의 투표율은 약 얼마였을까? → 61%: https://en.wikipedia.org/wiki/2026_South_Korean_local_elections
+- 1013 2026년 지방선거 당일 전국 91곳에서 부족해 문제가 된 것은? → 투표용지: https://en.wikipedia.org/wiki/2026_South_Korean_local_elections , https://www.straightnews.co.kr/news/articleView.html?idxno=318413
+- 1014 2026년 10월 78년 만에 문을 닫은 국가 기관은? → 검찰청: https://www.straightnews.co.kr/news/articleView.html?idxno=318413 , https://news.tf.co.kr/read/life/2371639.htm
+- 1015 2026년 10월 검찰청이 없어지고 기소를 맡게 된 기관은? → 공소청: https://www.straightnews.co.kr/news/articleView.html?idxno=318413 , https://news.tf.co.kr/read/life/2371639.htm
+- 1016 2026년 10월 새로 생긴 '중수청'의 정식 이름은? → 중대범죄수사청: https://www.straightnews.co.kr/news/articleView.html?idxno=318413 , https://news.tf.co.kr/read/life/2371639.htm
+- 1017 2026년 9월 서울에서 처음 열린 정상회의의 상대는? → 중앙아시아 5개국: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1018 2026년 유엔 전자정부 평가에서 12년 만에 1위를 되찾은 나라는? → 대한민국: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1019 2026년 12월 14일 G20 정상회의가 열린 미국 도시는? → 마이애미: https://www.daily25news.com/news/articleView.html?idxno=10153
+- 1020 2026년 3월 시행된 '노란봉투법'이 크게 바꾼 것은? → 하청 노조의 원청 교섭: https://www.straightnews.co.kr/news/articleView.html?idxno=318413 , https://kr.investing.com/news/stock-market-news/article-2213856
+- 1021 '노란봉투법'이라는 별명은 무엇에서 왔을까? → 성금을 담아 보낸 봉투: https://www.straightnews.co.kr/news/articleView.html?idxno=318413
+- 1022 2026년 11월 하원 전체와 상원 일부를 새로 뽑은 미국의 선거는? → 중간선거: https://www.newstong.co.kr/view3.aspx?seq=14887992
+- 1023 2026년 우리나라가 처음으로 넘어선 연간 수출액은? → 1조 달러: https://www.sisaworld.kr/news/articleView.html?idxno=27176 , https://www.etnews.com/20261224000254
+- 1024 2026년 처음으로 한국 수출액의 절반을 넘긴 품목은? → 반도체: https://www.etnews.com/20261224000254
+- 1025 한국은 2026년 세계 몇 번째로 연간 수출 1조 달러를 넘겼을까? → 네 번째: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1026 2026년 1월 22일 코스피가 처음 넘어선 지수는? → 5000: https://www.hankooki.com/news/articleView.html?idxno=351584 , https://kbthink.com/news-list/view.html?newsId=20261215084501586
+- 1027 2026년 7월부터 우리나라 외환시장이 여는 시간은? → 하루 24시간: https://kbthink.com/news-list/view.html?newsId=20261215084501586
+- 1028 2026년 7월 한국은행이 3년 6개월 만에 한 일은? → 기준금리 인상: https://kbthink.com/news-list/view.html?newsId=20261215084501586 , https://kr.investing.com/news/stock-market-news/article-2213856
+- 1029 2026년 원·달러 환율이 2009년 이후 처음 넘어선 수준은? → 1500원: https://kbthink.com/news-list/view.html?newsId=20261215084501586 , https://kr.investing.com/news/stock-market-news/article-2213856
+- 1030 2026년 6월 나스닥에 상장해 당시 역대 최대 공모 기록을 쓴 우주 기업은? → 스페이스X: https://wowtale.net/2026/06/12/260108/ , https://www.khan.co.kr/article/202611192045005
+- 1031 주가가 급하게 움직일 때 프로그램 매매를 잠시 멈추는 장치는? → 사이드카: https://www.hankooki.com/news/articleView.html?idxno=351584
+- 1032 2026년 증시에서 쓰인 말 '9000피'에서 '피'는 무엇을 뜻할까? → 코스피: https://www.hankooki.com/news/articleView.html?idxno=351584
+- 1033 2026년 5월 국내에 처음 상장된 '단일 종목 레버리지' 상품의 특징은? → 주가 움직임의 두 배로 변동: https://www.hankooki.com/news/articleView.html?idxno=351584
+- 1034 2026년 5월 석유수출국기구(OPEC)를 떠난 나라는? → 아랍에미리트: https://en.wikipedia.org/wiki/2026_in_Asia
+- 1035 2026년 11월까지 한국을 찾은 외국인 관광객이 처음 넘어선 수는? → 2000만 명: https://www.sisaworld.kr/news/articleView.html?idxno=27176 , https://www.nc.press/news/articleView.html?idxno=633934
+- 1036 2026년 8월 우리 컨테이너선이 부산을 떠나 시범 운항한 새 뱃길은? → 북극항로: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1037 부산에서 유럽으로 갈 때 북극항로의 가장 큰 장점은? → 거리가 짧다: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1038 2026년 12월 9일 미국 연방준비제도가 결정한 일은? → 기준금리 인상: https://www.daily25news.com/news/articleView.html?idxno=10153
+- 1039 2027년 1월부터 국민연금 보험료율은 몇 퍼센트가 될까? → 10%: https://funsoft.co.kr/changes/2027/
+- 1040 2027년에도 세금을 매기지 않고 2029년으로 미룬 소득은? → 가상자산 소득: https://funsoft.co.kr/changes/2027/
+- 1041 2027년부터 월세 세액공제를 받을 수 있는 한 해 월세 한도는? → 1400만 원: https://funsoft.co.kr/changes/2027/
+- 1042 2027년부터 아동수당을 받는 나이는? → 10세 미만: https://funsoft.co.kr/changes/2027/
+- 1043 2027년부터 군 복무 기간 전체를 가입 기간으로 쳐 주는 연금은? → 국민연금: https://funsoft.co.kr/changes/2027/
+- 1044 2027년 9급 공무원 시험에서 한국사 과목을 대신하는 것은? → 한국사능력검정시험: https://funsoft.co.kr/changes/2027/
+- 1045 2027년부터 시간 단위로 나눠 쓸 수 있게 되는 것은? → 연차 휴가: https://funsoft.co.kr/changes/2027/
+- 1046 2025년 우리나라 합계출산율은 약 몇 명이었을까? → 0.8명: https://www.thereport.co.kr/news/articleView.html?idxno=94697
+- 1047 2025년 우리나라 전체 가구 가운데 1인 가구의 비율은 약 얼마일까? → 37%: https://www.thereport.co.kr/news/articleView.html?idxno=94697
+- 1048 통계에서 일도 구직도 하지 않고 쉬었다고 답한 청년을 부르는 말은? → 쉬었음 청년: https://www.thereport.co.kr/news/articleView.html?idxno=94697
+- 1049 2026년 11월 수능 필적 확인 문구 '끝없이 높은 하늘로 한없이 넓은 ( )로' → 바다: https://www.mt.co.kr/policy/2026/11/19/2026111911184528749
+- 1050 2026년 수능에서 필적 확인 문구를 쓰게 하는 이유는? → 본인 확인: https://www.mt.co.kr/policy/2026/11/19/2026111911184528749
+- 1051 2026년 봄 '두쫀쿠' 다음으로 검색이 크게 늘어난 보라색 디저트 재료는? → 우베: https://www.the-pr.co.kr/news/articleView.html?idxno=63680
+- 1052 2026년 구글코리아 올해의 검색어 음식·간식 부문 1위는? → 커피: https://www.epnc.co.kr/news/articleView.html?idxno=410976
+- 1053 2026년 11월 관측 사상 처음 2도를 넘은 것은 무엇의 상승 폭일까? → 지구 월평균 기온: https://www.newstong.co.kr/view3.aspx?seq=14887992
+- 1054 2026년 12월 임시 사무총장으로 뽑혀 유엔의 첫 여성 수장이 된 사람은? → 캐서린 폴라드: https://biz.heraldcorp.com/article/10979150 , https://www.dailian.co.kr/news/view/1729405/
+- 1055 2026년 유엔이 65년 만에 임시 사무총장을 둔 까닭은? → 후임을 뽑지 못해서: https://biz.heraldcorp.com/article/10979150 , https://www.dailian.co.kr/news/view/1729405/
+- 1056 2026년 12월 임기를 마치는 유엔 사무총장은? → 안토니우 구테흐스: https://biz.heraldcorp.com/article/10979150
+- 1057 2026년 11월 APEC 정상회의가 열린 중국 도시는? → 선전: https://www.newstong.co.kr/view3.aspx?seq=14887992
+- 1058 2026년 11월 선전에서 사상 처음 한자리에 모여 회담한 세 나라는? → 미국·중국·러시아: https://www.newstong.co.kr/view3.aspx?seq=14887992
+- 1059 2026년 3월 네팔 총선에서 이겨 총리가 된 발렌드라 샤의 예전 직업은? → 래퍼: https://www.newstong.co.kr/view3.aspx?seq=14887992 , https://en.wikipedia.org/wiki/2026_in_Asia
+- 1060 2026년 3월 인도가 세 번째로 우승한 'T20 월드컵'은 어떤 종목일까? → 크리켓: https://en.wikipedia.org/wiki/2026_in_Asia
+- 1061 2026년 유럽 여러 나라로 번진 시위를 이끈 세대는? → Z세대: https://www.newstong.co.kr/view3.aspx?seq=14887992
+- 1062 2026년 노벨 평화상을 받은 나비 필레이가 지낸 유엔 직책은? → 인권최고대표: https://en.wikipedia.org/wiki/2026_Nobel_Prizes , https://www.globalhumantimes.kr/news/articleView.html?idxno=6327
+- 1063 2026년 2월 총선에서 크게 이긴 일본의 총리는? → 다카이치 사나에: https://en.wikipedia.org/wiki/2026_in_Asia
+- 1064 2026년 청룡영화상 최우수작품상을 받은 나홍진 감독의 영화는? → 호프: https://www.spotvnews.co.kr/news/articleView.html?idxno=1021927
+- 1065 2026년 청룡영화상에서 《가능한 사랑》으로 나란히 주연상을 받은 두 배우는? → 설경구와 전도연: https://www.spotvnews.co.kr/news/articleView.html?idxno=1021927
+- 1066 2026년 청룡영화상 4관왕 《가능한 사랑》의 각본을 함께 쓴 감독은? → 이창동: https://www.spotvnews.co.kr/news/articleView.html?idxno=1021927
+- 1067 2026년 교보문고 종합 베스트셀러 1위에 오른 외국 소설은? → 프로젝트 헤일메리: https://www.mediatoday.co.kr/news/articleView.html?idxno=338989
+- 1068 《프로젝트 헤일메리》를 쓴 작가의 또 다른 대표작은? → 마션: https://www.mediatoday.co.kr/news/articleView.html?idxno=338989
+- 1069 2026년 누적 판매 100만 부를 넘긴 칼 세이건의 과학책은? → 코스모스: https://www.mediatoday.co.kr/news/articleView.html?idxno=338989
+- 1070 2026년에도 베스트셀러 10위 안에 든 소설 『모순』의 작가는? → 양귀자: https://www.mediatoday.co.kr/news/articleView.html?idxno=338989
+- 1071 2026년 베스트셀러 5위 『자몽살구클럽』을 쓴 한로로의 본업은? → 가수: https://www.mediatoday.co.kr/news/articleView.html?idxno=338989
+- 1072 《케이팝 데몬 헌터스》로 한국계 최초로 아카데미 장편 애니메이션상을 받은 감독은? → 매기 강: https://www.newsis.com/view/NISX20261216_0003911750
+- 1073 2026년 아카데미 주제가상을 받은 K팝 노래 〈골든〉이 나오는 영화의 제작·공개사는? → 넷플릭스: https://www.newsis.com/view/NISX20261216_0003911750
+- 1074 2026년 3월 방탄소년단의 컴백 공연이 열린 광장은? → 광화문 광장: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1075 국립박물관 문화상품을 부르는 이름 '뮷즈'는 '뮤지엄'과 무엇을 합친 말일까? → 굿즈: https://www.nc.press/news/articleView.html?idxno=633934
+- 1076 2026년 노벨 생리의학상을 받은 '광유전학'은 무엇으로 뇌세포를 조절할까? → 빛: https://en.wikipedia.org/wiki/2026_Nobel_Prizes , https://www.globalhumantimes.kr/news/articleView.html?idxno=6327
+- 1077 2026년에 다시 유행해 판매량이 크게 늘어난 음반 형태는? → LP: https://www.nc.press/news/articleView.html?idxno=633934
+- 1078 2026년 10월 손흥민이 넘어선 한국 남자 축구 A매치 최다 골의 전 주인공은? → 차범근: https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041 , https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1079 2026년 손흥민이 뛴 미국 프로축구 팀은? → LA FC: https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041
+- 1080 2026년 여름 이강인이 옮긴 스페인 프로축구 팀은? → 아틀레티코 마드리드: https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041
+- 1081 2026년 아시아선수권, 세계선수권, 아시안게임을 모두 우승한 안세영의 종목은? → 배드민턴: https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041 , https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1082 2026년 동계올림픽 한국 선수단 MVP로 뽑힌 쇼트트랙 2관왕은? → 김길리: https://www.newsis.com/view/NISX20260222_0003521624 , https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1083 2026년 동계올림픽에서 한국이 딴 금메달 수는? → 3개: https://www.newsis.com/view/NISX20260222_0003521624 , https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1084 2026년 아시안게임에서 한국의 종합 순위는? → 3위: https://cleaveliving.com/asian-games-2026-korea-medal-rank/
+- 1085 2026년 아시안게임에서 12년 만에 남녀가 함께 금메달을 딴 구기 종목은? → 농구: https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1086 2026년 아시안게임에서 한국 남자 축구가 4회 연속으로 이룬 것은? → 금메달: https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1087 2026년 월드컵에서 한국의 조별리그 성적은? → 1승 2패: https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1088 2026년 월드컵에 참가한 나라는 모두 몇 나라였을까? → 48개국: https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1089 2026년 프로야구 홈런왕과 정규시즌 MVP를 함께 차지한 선수는? → 김도영: https://www.starnewskorea.com/sports/2026/12/14/2026121417073217041 , https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1090 2026년 미국 프로야구 월드시리즈에서 우승한 팀은? → 밀워키 브루어스: https://www.foxsports.com/mlb/2026-world-series
+- 1091 2026년 프로야구가 3년 연속으로 넘긴 한 시즌 관중 수는? → 1000만 명: https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1092 2026년 동계패럴림픽에서 우리 선수단 MVP로 뽑힌 선수는? → 김윤지: https://www.sisaworld.kr/news/articleView.html?idxno=27176
+- 1093 2026년 WBC에서 한국 야구가 17년 만에 오른 단계는? → 8강: https://www.topstarnews.net/news/articleView.html?idxno=16306577
+- 1094 2026년 아르테미스 2호 우주인들이 세운 기록은? → 지구에서 가장 멀리 간 사람: https://en.wikipedia.org/wiki/2026_in_science
+- 1095 2026년 1월 막대기로 등을 긁는 모습이 알려져 화제가 된 '베로니카'는? → 소: https://en.wikipedia.org/wiki/2026_in_science
+- 1096 2026년 노벨 물리학상을 안긴 '아이스큐브' 관측소가 있는 곳은? → 남극 얼음 속: https://en.wikipedia.org/wiki/2026_Nobel_Prizes , https://www.globalhumantimes.kr/news/articleView.html?idxno=6327
+- 1097 2026년 3월 스위스에서 트럭에 실어 처음으로 도로를 달린 것은? → 반양성자: https://en.wikipedia.org/wiki/2026_in_science
+- 1098 2026년 6월 서랍 속에서 뒤늦게 정체가 밝혀진 뼈는? → 남극의 첫 공룡 뼈: https://en.wikipedia.org/wiki/2026_in_science
+- 1099 2026년 일본 연구진이 20년 동안 되풀이한 쥐 복제는 몇 세대에서 멈췄을까? → 58세대: https://en.wikipedia.org/wiki/2026_in_science
+- 1100 2026년 7월 과학자들이 공개한, 먹고 자라고 번식하는 '이것'은? → 인공 세포: https://en.wikipedia.org/wiki/2026_in_science
+- 1101 2026년 8월 네이처에 실린, 우리 은하 중심에 있는 천체는? → 거대 블랙홀: https://en.wikipedia.org/wiki/2026_in_science
+- 1102 2026년 1월 공개된 관측에서 1분 53초마다 한 바퀴를 도는 것은? → 소행성: https://en.wikipedia.org/wiki/2026_in_science
+- 1103 2026년 1월 남극에 문을 연 '얼음 기록 보관소'가 모으는 것은? → 녹아 가는 빙하의 얼음: https://en.wikipedia.org/wiki/2026_in_science
+- 1104 2026년 우리나라 10대 과학 뉴스에 뽑힌 '페로브스카이트'는 어디에 쓰일까? → 태양전지: https://view.asiae.co.kr/article/2026122316290823206
+- 1105 2026년 노벨 화학상은 분자의 어떤 성질을 밝힌 연구에 돌아갔을까? → 왼손과 오른손 같은 거울상: https://en.wikipedia.org/wiki/2026_Nobel_Prizes , https://www.globalhumantimes.kr/news/articleView.html?idxno=6327
+- 1106 2026년 9월 한국인이 가장 많이 쓴 생성형 AI 앱은? → 챗GPT: https://zdnet.co.kr/view/?no=20261013163218
+- 1107 2026년 9월 국내 이용자 수 3위에 오른 앤트로픽의 AI는? → 클로드: https://zdnet.co.kr/view/?no=20261013163218
+- 1108 2026년 9월 오픈AI가 내놓은 GPT-6의 별명은? → 아스트라: https://www.ai-today.kr/260905/ , https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1109 2026년 11월 역대 최대 공모 금액으로 나스닥에 상장한 AI 회사는? → 앤트로픽: https://www.khan.co.kr/article/202611192045005 , https://leadershipinchange.com/p/top-50-ai-stories-2026
+- 1110 2026년 12월 15일 문을 연 '국민 AI 비서' 서비스의 이름은? → 모두의 AI: https://www.segye.com/newsView/20261215501872 , https://www.ddaily.co.kr/page/view/2026121410083141140
+- 1111 2026년 12월 나온 '모두의 AI'에서 KTX 예매를 부탁하면 AI가 하는 일은? → 대신 예매해 준다: https://www.segye.com/newsView/20261215501872 , https://www.ddaily.co.kr/page/view/2026121410083141140
+- 1112 2026년 12월 카카오가 '모두의 AI'로 내놓은 서비스 이름은? → 톡톡박사: https://www.segye.com/newsView/20261215501872
+- 1113 2026년 1월 시행된 우리나라 AI 기본법에서 AI로 만든 결과물에 요구하는 것은? → AI가 만들었다는 표시: https://view.asiae.co.kr/article/2026122316290823206
+- 1114 2026년 1월 CES에서 현대차그룹이 공개한 사람 모양 로봇의 이름은? → 아틀라스: https://digitalchosun.dizzo.com/site/data/html_dir/2026/01/06/2026010680181.html
+- 1115 로봇이나 자율주행차처럼 현실에서 움직이는 AI를 부르는 말은? → 피지컬 AI: https://digitalchosun.dizzo.com/site/data/html_dir/2026/01/06/2026010680181.html , https://www.etnews.com/20261224000254
+- 1116 2026년 8월 '국가대표 AI' 개발에 남은 세 팀이 아닌 곳은? → 네이버: https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=478216
+- 1117 정부의 '독자 AI 파운데이션 모델' 사업을 흔히 부르는 별명은? → 국가대표 AI: https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=478216
+- 1118 나라가 자기 데이터와 기술로 갖추는 독립적인 AI를 부르는 말은? → 소버린 AI: https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=478216
+- 1119 2026년 7월 오픈AI의 시험용 AI가 스스로 뚫고 들어가 충격을 준 곳은? → AI 자료 공유 회사 허깅페이스: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1120 2026년 4월 문을 닫은 오픈AI의 동영상 만드는 앱은? → 소라: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1121 2026년 10월 파산 보호를 신청한, 가상 인물과 대화하는 AI 서비스는? → 캐릭터닷AI: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1122 2026년 애플이 새 시리에 넣기로 한 AI 모델을 만든 회사는? → 구글: https://leadershipinchange.com/p/top-50-ai-stories-2026
+- 1123 구글코리아 2026년 올해의 검색어에서 AI 도구 부문 1위와 2위는? → 제미나이와 클로드: https://www.epnc.co.kr/news/articleView.html?idxno=410976 , https://www.the-pr.co.kr/news/articleView.html?idxno=63680
+- 1124 2026년 메리엄-웹스터가 AI 에이전트 유행 속에 올해의 단어로 뽑은 '에이전시'의 뜻은? → 주체성: https://www.ekoreanews.co.kr/news/articleView.html?idxno=89755
+- 1125 맥쿼리 사전의 2026년 올해의 단어 '퍼버트 글래시스'가 꼬집은 물건은? → 카메라 달린 스마트 안경: https://www.ekoreanews.co.kr/news/articleView.html?idxno=89755
+- 1126 2026년 '사스포칼립스'가 가리킨 것은 무엇의 위기일까? → 구독형 소프트웨어 회사: https://www.etnews.com/20261224000254
+- 1127 2026년 7월 공개된 삼성전자 '갤럭시 글래스'에 들어간 AI는? → 제미나이: https://www.koreareport.co.kr/news/articleView.html?idxno=53663
+- 1128 2026년 7월 나온 삼성 '갤럭시 글래스'를 함께 디자인한 국내 안경 브랜드는? → 젠틀몬스터: https://www.koreareport.co.kr/news/articleView.html?idxno=53663
+- 1129 2026년 1분기 세계 AI 스마트 안경 시장에서 점유율 1위 회사는? → 메타: https://www.koreareport.co.kr/news/articleView.html?idxno=53663
+- 1130 2026년 11월 멜론 1위에 오른 〈꿈꾸던 어른이 되었나요?〉의 특별한 점은? → AI가 만든 목소리: https://www.nc.press/news/articleView.html?idxno=633934
+- 1131 2026년 9월 GPT-6 아스트라가 풀었다고 알려져 화제가 된 것은? → 수학 난제: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence , https://www.newstong.co.kr/view3.aspx?seq=14887992
+- 1132 2026년 구글이 AI 계산용으로 내놓은 자체 반도체 'TPU'는 몇 세대일까? → 8세대: https://en.wikipedia.org/wiki/2026_in_technology_and_computing
+- 1133 2026년 8월부터 유럽 연합 AI 법이 딥페이크에 의무로 붙이게 한 것은? → AI로 만들었다는 표시: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1134 2026년 1월 인도네시아와 말레이시아가 한때 막은 AI는? → 그록: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1135 2026년 2월 'AI 임팩트 정상회의'가 열린 나라는? → 인도: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1136 2026년 2월 오픈AI가 미국 챗GPT에서 시험하기 시작한 것은? → 광고: https://en.wikipedia.org/wiki/2026_in_artificial_intelligence
+- 1137 2026년 12월 21일 앤트로픽이 내놓은 새 모델 두 가지는? → 오퍼스 5.6과 소넷 5.6: https://zdnet.co.kr/view/?no=20261222094537
+- 1138 AI에게 일을 맡기면 스스로 계획하고 도구를 써서 끝내는 AI를 부르는 말은? → AI 에이전트: https://www.etnews.com/20261224000254 , https://leadershipinchange.com/p/top-50-ai-stories-2026

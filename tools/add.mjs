@@ -7,11 +7,12 @@ const root = new URL('../', import.meta.url), file = n => new URL(n, root);
 const [input, flag] = process.argv.slice(2);
 const code = fs.readFileSync(file('questions.js'), 'utf8'), ctx = { window: {} };
 vm.runInNewContext(code, ctx);
+vm.runInNewContext(fs.readFileSync(file('bank.js'), 'utf8'), ctx); // 번호 20001부터의 상식 문제 은행. 중복 검사에만 씁니다
 const { CATS, QUESTIONS } = ctx.window, list = JSON.parse(fs.readFileSync(input, 'utf8')), errors = [];
 const norm = s => s.replace(/[\s'"‘’“”《》「」『』?,.·()]/g, ''), seen = new Set(QUESTIONS.map(q => norm(q[2])));
-let id = Math.max(1000, ...QUESTIONS.map(q => q[0]));
+let id = Math.max(1000, ...QUESTIONS.map(q => q[0]).filter(n => n < 20000));
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10), rows = [];
-if (!list.length || list.length > 20) errors.push('한 번에 1~20문제만 넣을 수 있습니다.');
+if (!list.length || list.length > 200) errors.push('한 번에 1~200문제만 넣을 수 있습니다.');
 for (const [i, x] of list.entries()) {
   const bad = m => errors.push(`${i + 1}번째 문제: ${m}`), text = (v, n) => typeof v === 'string' && v.trim() === v && v.length > 0 && v.length <= n && !/[<>\n\\]/.test(v);
   if (!CATS[x.cat]) bad('없는 분야입니다.');
@@ -30,12 +31,14 @@ for (const [i, x] of list.entries()) {
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 const end = code.indexOf('\n];', code.indexOf('window.QUESTIONS=')), next = code.slice(0, end).trimEnd().replace(/,$/, '') + ',\n' + rows.map(r => JSON.stringify(r)).join(',\n') + code.slice(end);
-vm.runInNewContext(next, ctx);
-if (ctx.window.QUESTIONS.length !== QUESTIONS.length + rows.length) throw new Error('붙인 뒤 문제 수가 맞지 않습니다.');
+const own = { window: {} }, before = { window: {} };
+vm.runInNewContext(code, before);
+vm.runInNewContext(next, own);
+if (own.window.QUESTIONS.length !== before.window.QUESTIONS.length + rows.length) throw new Error('붙인 뒤 문제 수가 맞지 않습니다.');
 if (flag === '--write') {
   fs.writeFileSync(file('questions.js'), next);
   const html = fs.readFileSync(file('index.html'), 'utf8'), v = Math.max(...[...html.matchAll(/\?v=(\d+)/g)].map(m => +m[1])) + 1;
   fs.writeFileSync(file('index.html'), html.replace(/\?v=\d+/g, `?v=${v}`));
   fs.appendFileSync(file('tools/sources.md'), `\n## ${today}\n\n` + rows.map((r, i) => `- ${r[0]} ${r[2]} → ${r[3]}: ${list[i].src.join(' , ')}`).join('\n') + '\n');
-  console.log(`${rows.length}문제를 넣었습니다. 모두 ${ctx.window.QUESTIONS.length}문제, 파일 버전 ${v}`);
+  console.log(`${rows.length}문제를 넣었습니다. 모두 ${QUESTIONS.length + rows.length}문제, 파일 버전 ${v}`);
 } else console.log(`검사 통과: ${rows.length}문제`);
