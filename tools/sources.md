@@ -105,7 +105,7 @@
 - 1098 2026년 6월 서랍 속에서 뒤늦게 정체가 밝혀진 뼈는? → 남극의 첫 공룡 뼈: https://en.wikipedia.org/wiki/2026_in_science
 - 1099 2026년 일본 연구진이 20년 동안 되풀이한 쥐 복제는 몇 세대에서 멈췄을까? → 58세대: https://en.wikipedia.org/wiki/2026_in_science
 - 1100 2026년 7월 과학자들이 공개한, 먹고 자라고 번식하는 '이것'은? → 인공 세포: https://en.wikipedia.org/wiki/2026_in_science
-- 1101 2026년 8월 네이처에 실린, 우리 은하 중심에 있는 천체는? → 거대 블랙홀: https://en.wikipedia.org/wiki/2026_in_science
+- 1101 우리 은하 한가운데에 있는 '궁수자리 A*'의 정체는? → 거대 블랙홀: https://en.wikipedia.org/wiki/2026_in_science
 - 1102 2026년 1월 공개된 관측에서 1분 53초마다 한 바퀴를 도는 것은? → 소행성: https://en.wikipedia.org/wiki/2026_in_science
 - 1103 2026년 1월 남극에 문을 연 '얼음 기록 보관소'가 모으는 것은? → 녹아 가는 빙하의 얼음: https://en.wikipedia.org/wiki/2026_in_science
 - 1104 2026년 우리나라 10대 과학 뉴스에 뽑힌 '페로브스카이트'는 어디에 쓰일까? → 태양전지: https://view.asiae.co.kr/article/2026122316290823206
@@ -153,3 +153,7 @@
 - AI (번호 20001~20154, 20684~20800, 25223~25311): 한국어 위키백과(다트머스 회의, 앨런 튜링, 알파고, 알파고 제로, 이세돌, 제프리 힌턴, 앤트로픽, 모델 컨텍스트 프로토콜, 미스트랄 AI, 엑사원, 노트북LM, 인공지능법, AI 기본법, 국가대표 AI 등 문제에 나온 이름의 문서), 영어 위키백과(OpenAI, Google DeepMind, Attention Is All You Need, IBM Watson, ELIZA, Deep Blue, Libratus, Edmond de Belamy, Halicin, reCAPTCHA, Three Mile Island, Cursor, LMArena, ChatGPT Atlas, Yann LeCun, Mira Murati, Cohere 등), 딥마인드 공식 블로그(GNoME, GraphCast, 2025년 수학 올림피아드), 카카오 보도 자료(카나나), 미국 저작권청(AI 저작권 보고서), 메리엄-웹스터(2025년 올해의 단어).
 - 국기 그림 일부: flag-icons (MIT License, Copyright (c) 2013 Panayiotis Lipiridis).
 - 유래와 뒷이야기 1차 (번호 31001~31089, 낱말·예술·경제·디지털·역사·과학·지명): 한국어 위키백과의 문제에 나온 이름의 문서(시치미, 보이콧, 마지노선, 멘토, 모나리자, 에펠탑, 명량 해전, 황희, 나폴레옹, 문어, 금성, 포스트잇, 알래스카 매입 등), 영어 위키백과(Symphony No. 9, Horned helmet, Let them eat cake, Lipstick effect, Software bug, At sign, World Wide Web, Frankenstein, Seahorse, Sloth, Hook-and-loop fastener, Strawberry, Banana, Liver regeneration, Desert, El Niño, Pluto, Penicillin, Arctic, Flag of Nepal, Swiss Guard), 어처구니: https://sgsg.hankyung.com/article/2008032787351
+
+## questions.js 처음 문제 (번호 1~938)
+
+2026-12-26에 다시 확인했습니다. 상식 문제는 한국어 위키백과에서 문제나 해설에 나온 이름의 문서와 맞춰 보았고, 2026년 소식은 한국어·영어 위키백과와 언론 기사로 확인했습니다. 속담과 성경 문제는 널리 쓰이는 표현과 해설에 적은 장·절을 읽어 보기만 했습니다. 고친 것: 622, 803(1945년 → 1947년), 832, 1101, 1105. 겹쳐서 뺀 것: 817.
