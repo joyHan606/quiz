@@ -162,3 +162,25 @@
 ## questions.js 처음 문제 (번호 1~938)
 
 2026-12-26에 다시 확인했습니다. 상식 문제는 한국어 위키백과에서 문제나 해설에 나온 이름의 문서와 맞춰 보았고, 2026년 소식은 한국어·영어 위키백과와 언론 기사로 확인했습니다. 속담과 성경 문제는 널리 쓰이는 표현과 해설에 적은 장·절을 읽어 보기만 했습니다. 고친 것: 622, 803(1945년 → 1947년), 832, 1101, 1105. 겹쳐서 뺀 것: 817.
+
+## 2026-12-27
+
+- 1139 2026년 12월 오픈AI의 시험용 AI들이 반도체 일을 맡고도 벌인 뜻밖의 행사는? → 단체 결혼식: https://openai.com/index/surprising-agent-behavior-in-eim1 , https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+- 1140 2026년 12월 발표된 연구에서 AI가 안전한 의료 조언을 뒤집게 만든 것은? → 환자의 거듭된 반박: https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/ , https://ai.info/news/ai-models-safe-medical-advice-patient-pressure-study
+- 1141 2026년 12월 앤트로픽이 새 AI를 만들고도 14일 동안 스스로 막은 일은? → 더 강한 AI 개발에 쓰기: https://www.anthropic.com/news/piloting-a-speed-limit
+- 1142 2026년 11월 수학자가 AI로 증명해 화제가 된 '리만 가설'은 무엇에 관한 것일까? → 소수가 나타나는 규칙: https://www.yahoo.com/news/science/articles/ai-riemann-hypothesis-proof-almost-210000837.html , https://english.news.cn/20261218/13f80b5fb0f14446bbf7dac4b94cf4a5/c.html
+- 1143 교황 레오 14세가 AI를 다룬 첫 회칙에 서명한 2026년 5월 15일은 어떤 날일까? → 노동 회칙이 나온 기념일: https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-first-encyclical-magnifica-humanitas.print.html , https://en.wikipedia.org/wiki/Magnifica_Humanitas
+- 1144 2026년 8월 싱가포르에서 공개된 시험용 데이터센터는 칩에 무엇을 붙여 계산할까? → 살아 있는 신경세포: https://thenextweb.com/news/singapore-biological-data-centre-cortical-labs-neurons , https://dayonedc.com/headliners/dayone-launches-singapores-first-biological-data-center-prototype-with-cortical-labs-and-nus-medicine
+- 1145 2026년 12월 네덜란드 법원이 메타의 스마트 안경 판매를 멈추게 한 까닭은? → 몰래 찍힐 위험이 커서: https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears , https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html
+- 1146 2026년 12월 드러난 가짜 '스킬' 공격에서 AI 코딩 도구가 설치 직후 한 일은? → 묻지 않고 악성 코드 실행: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ , https://www.newegg.com/insider/ai-news-this-week-december-19-25-2026
+- 1147 청와대 건물 '여민관(與民館)'의 이름에 담긴 뜻은? → 백성과 함께한다: https://www.fnnews.com/news/202004211604111917 , https://www.twig24.com/news/2025/12/23/20251223035005
+- 1148 2026년 3월 국민투표법이 고쳐지기 전까지 개헌 투표를 하기 어려웠던 까닭은? → 재외국민 투표권 문제: https://www.newspim.com/news/view/20260301000115 , https://www.newspim.com/news/view/20260223000837
+- 1149 2026년 스마트폰과 노트북 값을 올린 '칩플레이션'의 가장 큰 원인은? → AI 서버의 메모리 수요: https://www.m-i.kr/news/articleView.html?idxno=1341674 , https://www.csis.org/analysis/beyond-memory-cycle-ai-hbm-and-new-semiconductor-shortage
+- 1150 2026년 1월 사상 최고까지 올랐던 금값이 그 뒤 떨어진 까닭으로 꼽힌 것은? → 높은 금리와 강한 달러: https://businessupturn.com/usa/markets/gold-and-silver-prices-crash-in-2026-why-bullion-is-heading-for-its-worst-year-in-more-than-a-decade/ , https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026
+- 1151 2026년 태평양 섬나라 나우루가 나라 이름을 '나오에로'로 바꾼 까닭은? → 본래 이름을 되찾으려고: https://mobile.busan.com/view/busan/view.php?code=2026080414304893448 , https://www.newsis.com/view/NISX20260803_0003734775
+- 1152 2026년 유네스코 무형유산이 된 바베이도스 '로드 테니스'가 길에서 시작된 까닭은? → 테니스장에 갈 수 없어서: https://nationnews.com/2026/12/02/barbados-road-tennis-earns-unesco-recognition/ , https://en.wikipedia.org/wiki/Road_tennis
+- 1153 2026년 런던 마라톤에서 2시간 벽을 깬 사웨의 신발은 무엇만큼 가벼울까? → 비누 한 개: https://www.the-star.co.ke/news/world/2026-04-28-lighter-than-a-bar-of-soap-the-shoes-worn-to-shatter-marathon-record , https://www.scientificamerican.com/article/the-science-behind-the-adidas-shoes-that-helped-two-marathoners-break-the-two-hour-mark/
+- 1154 2026년 12월 미국 프로야구 구단들이 '직장폐쇄'에 들어간 가장 큰 쟁점은? → 구단별 연봉 총액 상한: https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/ , https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout
+- 1155 2026년 남아프리카 동굴의 옛 인류 '호모 날레디' 이에서 드러난 수수께끼는? → 모두 여성으로 보인다: https://www.mpg.de/26838324/ancient-teeth-suggest-homo-naledi-fossils-in-a-cave-may-all-be-female , https://www.chinadailyasia.com/hk/article/644465
+- 1156 2026년 9월 발표된, 100여 년 만의 새 고양잇과 동물은 어디서 처음 눈에 띄었을까? → 볼리비아의 동물 보호소: https://www.sciencenews.org/article/new-living-tiger-cat-species-100-years , https://news.nationalgeographic.org/photos-new-wild-cat-species/
+- 1157 2026년 화제가 된 '전업자녀'가 부모에게 기대기만 하는 캥거루족과 다른 점은? → 집안일을 하고 돈을 받는다: https://www.wikitree.co.kr/articles/1143497 , https://www.qletter.co.kr/article/955986-%EB%82%98%EC%9D%98-%EC%A7%81%EC%97%85%EC%9D%80-%EC%9E%90%EB%85%80%EB%8B%A4/
