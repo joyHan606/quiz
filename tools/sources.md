@@ -154,6 +154,8 @@
 - 국기 그림 일부: flag-icons (MIT License, Copyright (c) 2013 Panayiotis Lipiridis).
 - 유래와 뒷이야기 1차 (번호 31001~31089, 낱말·예술·경제·디지털·역사·과학·지명): 한국어 위키백과의 문제에 나온 이름의 문서(시치미, 보이콧, 마지노선, 멘토, 모나리자, 에펠탑, 명량 해전, 황희, 나폴레옹, 문어, 금성, 포스트잇, 알래스카 매입 등), 영어 위키백과(Symphony No. 9, Horned helmet, Let them eat cake, Lipstick effect, Software bug, At sign, World Wide Web, Frankenstein, Seahorse, Sloth, Hook-and-loop fastener, Strawberry, Banana, Liver regeneration, Desert, El Niño, Pluto, Penicillin, Arctic, Flag of Nepal, Swiss Guard), 어처구니: https://sgsg.hankyung.com/article/2008032787351
 - 유래와 뒷이야기 2차 (번호 31090~31126, 스포츠·정치·역사·과학): 한국어 위키백과의 문제에 나온 이름의 문서(해트트릭, 마라톤, 재키 로빈슨, 딕 포스버리, 투우, 부부젤라, 컬링, 농구, 올림픽 성화, 올림픽 줄다리기, 레임덕, 좌파, 악법도 법이다, 영국 하원 의장, 노벨 평화상, 헨드릭 하멜, 직지심체요절, 무령왕릉, 조선왕조실록, 김치, 조선 세종, 백년 전쟁, 아이작 뉴턴, 음펨바 효과, 레일리 산란, 비행운, 낙타, 카멜레온, 테트로도톡신, 북두칠성, 뢴트겐, 백신 등), 영어 위키백과(Ken Aston, Nadia Comăneci, Miranda v. Arizona, Pencil)
+- 유래와 뒷이야기 3차 (번호 31127~31218, 우리말·문화·경제·역사·과학·지역·인물): 한국어 위키백과의 문제에 나온 이름의 문서(배수진은 한신, 오감도는 이상, 조삼모사는 '조삼모사 (만화)', 쇼팽의 심장은 '성십자가 성당 (바르샤바)'), 영어 위키백과(Cardigan, Denim, BWV 211, The Little Prince, The Final Problem, Jørn Utzon, Barcode, Diners Club, Urinal target, The More The Better, Schabowski, Ten percent of the brain myth, Lifeboats of the Titanic, Florence Nightingale, Astronomy on Mars)
+- 성경 문제(501~535): 한국어 위키백과의 인물 문서와 대조
 
 ## questions.js 처음 문제 (번호 1~938)
 
