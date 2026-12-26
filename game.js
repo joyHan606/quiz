@@ -109,9 +109,9 @@ function checkAll(){if(isHost()&&G.ph==='q'&&G.pl.every(p=>p.d||p.off))reveal()}
 
 /* ---------- 진행 (방장) ---------- */
 function makeDeck(cats,count){
-  const past=store('past')||[];const pools=shuffle(cats).map(c=>{const a=shuffle(QS.filter(q=>q[1]===c&&playable(q))).sort((x,y)=>past.lastIndexOf(x[0])-past.lastIndexOf(y[0]));return a});
+  const past=store('past')||[],at=new Map(past.map((x,i)=>[x,i+1]));const pools=shuffle(cats).map(c=>{const a=shuffle(QS.filter(q=>q[1]===c&&playable(q))).sort((x,y)=>(at.get(x[0])||0)-(at.get(y[0])||0));return a});
   const deck=[];let i=0;while(deck.length<count&&pools.some(p=>p.length)){const p=pools[i++%pools.length];if(p.length)deck.push(p.shift()[0])}
-  store('past',[...past.filter(x=>!deck.includes(x)),...deck].slice(-200));return deck}
+  store('past',[...past.filter(x=>!deck.includes(x)),...deck].slice(-5000));return deck}
 const playable=q=>!q[6]?.startsWith('photo:')||!!PHOTO_CREDITS[q[6].slice(6)];
 function create(){
   const n=set.n;G={b:QS.length,gid:rid(),host:cid,ep:0,ph:'lobby',n,cats:[...set.cats],count:set.count,time:set.time,deck:[],i:0,r:0,ord:[0,1,2,3],pl:[{cid,name:me.name,ch:set.ch,s:0,ok:0,d:0,c:-1,add:0,off:0}]};
