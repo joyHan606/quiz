@@ -184,3 +184,36 @@
 - 1155 2026년 남아프리카 동굴의 옛 인류 '호모 날레디' 이에서 드러난 수수께끼는? → 모두 여성으로 보인다: https://www.mpg.de/26838324/ancient-teeth-suggest-homo-naledi-fossils-in-a-cave-may-all-be-female , https://www.chinadailyasia.com/hk/article/644465
 - 1156 2026년 9월 발표된, 100여 년 만의 새 고양잇과 동물은 어디서 처음 눈에 띄었을까? → 볼리비아의 동물 보호소: https://www.sciencenews.org/article/new-living-tiger-cat-species-100-years , https://news.nationalgeographic.org/photos-new-wild-cat-species/
 - 1157 2026년 화제가 된 '전업자녀'가 부모에게 기대기만 하는 캥거루족과 다른 점은? → 집안일을 하고 돈을 받는다: https://www.wikitree.co.kr/articles/1143497 , https://www.qletter.co.kr/article/955986-%EB%82%98%EC%9D%98-%EC%A7%81%EC%97%85%EC%9D%80-%EC%9E%90%EB%85%80%EB%8B%A4/
+
+## 2026-12-27 세계 지도
+
+- 1158 지도에서 색칠한 나라는 어디일까? → 이집트: https://ko.wikipedia.org/wiki/이집트
+- 1159 지도에서 색칠한 나라는 어디일까? → 사우디아라비아: https://ko.wikipedia.org/wiki/사우디아라비아
+- 1160 지도에서 색칠한 나라는 어디일까? → 몽골: https://ko.wikipedia.org/wiki/몽골
+- 1161 지도에서 색칠한 나라는 어디일까? → 카자흐스탄: https://ko.wikipedia.org/wiki/카자흐스탄
+- 1162 지도에서 색칠한 나라는 어디일까? → 남아프리카 공화국: https://ko.wikipedia.org/wiki/레소토
+- 1163 지도에서 색칠한 나라는 어디일까? → 마다가스카르: https://ko.wikipedia.org/wiki/마다가스카르
+- 1164 지도에서 색칠한 나라는 어디일까? → 에티오피아: https://ko.wikipedia.org/wiki/커피
+- 1165 지도에서 색칠한 나라는 어디일까? → 아르헨티나: https://en.wikipedia.org/wiki/Etymology_of_Argentina
+- 1166 지도에서 색칠한 나라는 어디일까? → 페루: https://ko.wikipedia.org/wiki/페루
+- 1167 지도에서 색칠한 나라는 어디일까? → 콜롬비아: https://en.wikipedia.org/wiki/Geography_of_Colombia
+- 1168 지도에서 색칠한 나라는 어디일까? → 쿠바: https://ko.wikipedia.org/wiki/쿠바
+- 1169 지도에서 색칠한 나라는 어디일까? → 아이슬란드: https://ko.wikipedia.org/wiki/아이슬란드
+- 1170 지도에서 색칠한 나라는 어디일까? → 노르웨이: https://ko.wikipedia.org/wiki/노르웨이
+- 1171 지도에서 색칠한 나라는 어디일까? → 핀란드: https://ko.wikipedia.org/wiki/핀란드
+- 1172 지도에서 색칠한 나라는 어디일까? → 스위스: https://ko.wikipedia.org/wiki/스위스
+- 1173 지도에서 색칠한 나라는 어디일까? → 포르투갈: https://ko.wikipedia.org/wiki/호카곶
+- 1174 지도에서 색칠한 나라는 어디일까? → 인도네시아: https://ko.wikipedia.org/wiki/인도네시아
+- 1175 지도에서 색칠한 나라는 어디일까? → 태국: https://en.wikipedia.org/wiki/Thai_exceptionalism
+- 1176 지도에서 색칠한 나라의 수도는? → 앙카라: https://ko.wikipedia.org/wiki/앙카라
+- 1177 지도에서 색칠한 나라의 수도는? → 브라질리아: https://ko.wikipedia.org/wiki/브라질리아
+- 1178 지도에서 색칠한 나라의 수도는? → 오타와: https://ko.wikipedia.org/wiki/오타와
+- 1179 지도에서 색칠한 나라의 수도는? → 웰링턴: https://ko.wikipedia.org/wiki/웰링턴
+- 1180 동그라미 친 곳에 있는, 지중해와 홍해를 잇는 운하는? → 수에즈 운하: https://ko.wikipedia.org/wiki/수에즈_운하
+- 1181 동그라미 친 곳에서 태평양과 대서양을 잇는 뱃길은? → 파나마 운하: https://ko.wikipedia.org/wiki/파나마_운하
+- 1182 동그라미 친 곳은 중동 석유가 지나는 길목이다. 이름은? → 호르무즈 해협: https://ko.wikipedia.org/wiki/호르무즈_해협
+- 1183 동그라미 친 곳은 인도양과 태평양을 잇는 뱃길이다. 이름은? → 말라카 해협: https://ko.wikipedia.org/wiki/믈라카_해협
+- 1184 동그라미 친 곳은 유럽과 아프리카가 마주 보는 곳이다. 이름은? → 지브롤터 해협: https://ko.wikipedia.org/wiki/지브롤터_해협
+- 1185 동그라미 친 곳은 다윈이 진화론의 실마리를 얻은 섬들이다. 이름은? → 갈라파고스 제도: https://ko.wikipedia.org/wiki/갈라파고스_제도
+- 1186 동그라미 친 곳에 있는, 세계에서 가장 깊은 호수는? → 바이칼호: https://ko.wikipedia.org/wiki/바이칼호
+- 1187 동그라미 친 곳은 모아이 석상으로 유명한 섬이다. 이름은? → 이스터섬: https://en.wikipedia.org/wiki/Easter_Island

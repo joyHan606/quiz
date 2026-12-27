@@ -168,6 +168,7 @@ function lobby(){const inn=G.pl.some(p=>p.cid===cid),em=G.n-G.pl.length;
 const bar=t=>`<div class="bar"><span>${t}</span>${quitAsk?`<button data-act="stay">계속하기</button><button data-act="quit">${isHost()&&G.n>1?'방 닫기':'정말 나가기'}</button>`:'<button data-act="ask">나가기</button>'}</div>`;
 function pic(q,shown){const [t,v]=(q[6]||'').split(':');
   if(t==='flag')return`<div class="pic"><img class="flag" ${v==='np'?'style="border:0;background:none"':''} src="flags/${v}.svg" alt="국기 그림"></div>`;
+  if(t==='world')return WORLD.pic(v);
   if(t==='map')return`<div class="pic"><svg viewBox="0 0 320 240" role="img" aria-label="나라 윤곽"><path d="${SHAPES[v]}"/></svg></div>`;
   if(t==='photo')return`<div class="pic"><img src="photos/${v}.jpg" alt="문제 사진"></div>${shown?`<p class="cred">사진: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(PHOTO_CREDITS[v][1])}" target="_blank" rel="noopener">${esc(PHOTO_CREDITS[v][0])}</a></p>`:''}`;return''}
 

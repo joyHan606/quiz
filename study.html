@@ -30,6 +30,7 @@ button:disabled{opacity:.5;cursor:default}
 .pic{margin-top:12px}.pic img{max-width:100%;height:min(36vh,300px);object-fit:contain;border:2px solid var(--line);border-radius:6px;background:#fff}
 .pic .flag{height:min(26vh,180px);border-radius:0}.pic .bare{border:0;background:none}
 .pic svg{width:min(300px,100%);max-height:30vh;fill:var(--blue)}
+.pic .world{width:min(400px,100%);max-height:none;background:#cfe4f3;border:2px solid var(--line);border-radius:6px}
 .cred{font-size:13px;margin-top:4px}
 .opts{margin-top:14px;padding-top:12px;border-top:1px solid var(--soft)}
 .ans{margin-top:14px;padding-top:14px;border-top:2px dashed var(--line)}.ans .big{color:var(--green)}
@@ -45,6 +46,7 @@ ul{list-style:none;margin:0;padding:0}
 <script src="questions.js"></script>
 <script src="bank.js?b=9"></script>
 <script src="shapes.js"></script>
+<script src="world.js"></script>
 <script>
 {
 /* 주소의 # 뒤가 공부할 묶음입니다 (#news, #all, #hard). 그래서 휴대폰의 뒤로 가기로 분야 목록에 돌아옵니다.
@@ -63,6 +65,7 @@ const top=t=>`<nav class="bar">${t}<a class="btn" href="./">게임으로</a></na
 
 function pic(q,shown){const [t,v]=(q[6]||'').split(':');
   if(t==='flag')return`<div class="pic"><img class="flag ${v==='np'?'bare':''}" loading="lazy" src="flags/${v}.svg" alt="국기 그림"></div>`;
+  if(t==='world')return WORLD.pic(v);
   if(t==='map')return`<div class="pic"><svg viewBox="0 0 320 240" role="img" aria-label="나라 윤곽"><path d="${SHAPES[v]}"/></svg></div>`;
   if(t==='photo')return`<div class="pic"><img loading="lazy" src="photos/${v}.jpg" alt="문제 사진"></div>${shown?`<p class="cred">사진: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(PHOTO_CREDITS[v][1])}" target="_blank" rel="noopener">${esc(PHOTO_CREDITS[v][0])}</a></p>`:''}`;
   return''}

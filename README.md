@@ -11,7 +11,7 @@
 
 - 사진: 위키미디어 공용. 사진별 저작자와 라이선스는 `questions.js`의 `PHOTO_CREDITS`와 게임의 정답 화면에 있습니다. 사진은 크기를 줄였습니다.
 - 국기: [flag-icons](https://github.com/lipis/flag-icons) (MIT)
-- 나라 윤곽: Natural Earth (퍼블릭 도메인), [world-atlas](https://github.com/topojson/world-atlas)
+- 나라 윤곽과 세계 지도(`shapes.js`, `world.js`): Natural Earth (퍼블릭 도메인), [world-atlas](https://github.com/topojson/world-atlas)
 - 통신: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT)
 
 ## 회원 기능 (Supabase)
