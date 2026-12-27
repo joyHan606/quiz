@@ -217,3 +217,28 @@
 - 1185 동그라미 친 곳은 다윈이 진화론의 실마리를 얻은 섬들이다. 이름은? → 갈라파고스 제도: https://ko.wikipedia.org/wiki/갈라파고스_제도
 - 1186 동그라미 친 곳에 있는, 세계에서 가장 깊은 호수는? → 바이칼호: https://ko.wikipedia.org/wiki/바이칼호
 - 1187 동그라미 친 곳은 모아이 석상으로 유명한 섬이다. 이름은? → 이스터섬: https://en.wikipedia.org/wiki/Easter_Island
+
+## 2026-12-28
+
+- 1188 2026년 코펜하겐대 등 연구진이 AI 챗봇을 두고 경고한 '지식 붕괴'란? → 접하는 정보의 폭이 좁아진다: https://science.ku.dk/english/press/news/2026/ai-chatbots-give-us-a-narrow-slice-of-knowledge-researchers-warn-of-knowledge-collapse/
+- 1189 2026년 12월 6개국 조사에서 'AI가 나를 이해한다'는 느낌과 무관했던 것은? → AI가 내 가치관을 맞히는 정도: https://arxiv.org/abs/2612.29329 , https://www.alphaxiv.org/ko/abs/2612.29329
+- 1190 2026년 덴마크 연구진의 AI가 응급실 환자의 얼굴 사진 한 장으로 가늠한 것은? → 곧 숨질 위험: https://www.sciencedaily.com/releases/2026/12/261217201312.htm , https://scitechdaily.com/scientists-say-a-single-facial-photo-could-reveal-how-likely-you-are-to-die/
+- 1191 2026년 12월 한 연구진이 공개 AI 모델에 하루 만에 몰래 심어 보인 것은? → 시키지 않은 명령을 내리는 뒷문: https://quesma.com/blog/backdooring-open-weight-models/ , https://ai.info/news/quesma-open-weight-model-backdoor-one-day
+- 1192 스페인 은행 BBVA가 2027년 2월부터 AI 비서에게 알려 주지 못하게 하기로 한 것은? → 은행 비밀번호: https://en.softonic.com/articles/bbvas-new-banking-terms-ban-sharing-passwords-with-bots , https://superpowerdaily.com/posts/bbva-will-bar-customers-from-sharing-banking-passwords-with-outside-ai-agents
+- 1193 2026년 12월 중국 베이징의 시험 생산 라인에서 로봇들이 맡아 화제가 된 일은? → 사람 모양 로봇 조립: https://humanoid.guide/x-humanoid-pilots-tiangong-3-0-assembly-with-wheeled-robots/ , https://businessupturn.com/technology/beijings-x-humanoid-shows-its-robots-helping-assemble-other-humanoids-on-pilot-line/
+- 1194 무선 인터넷 '와이파이(Wi-Fi)'라는 이름에 담긴 뜻은? → 아무 뜻도 없다: https://www.merriam-webster.com/wordplay/what-does-wi-fi-really-mean , https://boingboing.net/2005/11/08/wifi-isnt-short-for.html
+- 1195 웹사이트가 방문자를 기억할 때 쓰는 '쿠키'는 어디에서 온 이름일까? → 컴퓨터 용어 '매직 쿠키': https://en.wikipedia.org/wiki/HTTP_cookie , https://hiddenheroes.netguru.com/lou-montulli
+- 1196 2026년 5월 7일 국회의 개헌안 표결이 '투표 불성립'으로 끝난 까닭은? → 참여한 의원이 모자라서: https://www.lawtimes.co.kr/news/articleView.html?idxno=220432 , https://view.asiae.co.kr/article/2026050716412926552
+- 1197 1962년 12월 26일 공포된 헌법에 처음 들어가 지금까지 이어지는 내용은? → 인간으로서의 존엄과 가치: https://theme.archives.go.kr/next/rule/sub2_06.do , https://www.careyounews.org/news/articleView.html?idxno=13197
+- 1198 2026년 3월 약 30년 만에 되살아난 '석유 최고가격제'가 상한을 둔 값은? → 정유사가 주유소에 넘기는 값: https://m.ceoscoredaily.com/page/view/2026031316332927694 , https://www.joongangenews.com/news/articleView.html?idxno=502023
+- 1199 2026년 1월 피스타치오 수입 단가가 1년 새 84%나 뛴 까닭으로 꼽힌 것은? → 두바이 쫀득 쿠키 열풍: https://www.khan.co.kr/article/202601221346001 , https://www.newsspirit.kr/news/articleView.html?idxno=28736
+- 1200 2026년 초 '경도'라는 이름으로 낯선 사람들이 모여 한 놀이는? → 경찰과 도둑: https://www.careet.net/1843 , https://luckyvicky.moamoang.co.kr/trends/short-socialing-meaning/
+- 1201 2026년 12월 전북 고창처럼 겨울에 서해안에 폭설이 잦은 까닭은? → 찬 공기가 따뜻한 바다를 지나서: https://www.ytn.co.kr/_ln/0108_202612251132267953 , https://www.ytn.co.kr/_ln/0134_202501081721128165 , https://www.khan.co.kr/article/202612262007001/
+- 1202 영국에서 2009년 이후 태어난 사람에게 2027년부터 평생 팔 수 없게 되는 것은? → 담배: https://www.purdueexponent.org/news/national/uks-smoke-free-generation-law-five-key-questions/article_7fd1b01a-05a5-5452-8846-819d49429e4d.html , https://www.israelnationalnews.com/news/436364
+- 1203 2026년 8월 아이슬란드 국민투표에서 유럽 연합 가입 협상 재개를 막은 주된 걱정은? → 어업을 지키기 어렵다: https://www.aljazeera.com/news/2026/8/30/iceland-rejects-eu-membership-plan-in-referendum , https://gulfnews.com/world/europe/iceland-voters-reject-proposal-to-revive-eu-membership-talks-1.500657047
+- 1204 2026년 60돌을 맞은 한국 창작 뮤지컬의 시작 〈살짜기 옵서예〉의 바탕은? → 고전 소설 『배비장전』: https://www.themusical.co.kr/News/Detail?num=224 , https://weekly.khan.co.kr/article/201508101639161 , https://www.dailian.co.kr/news/view/1730247/%EA%B2%A9%EB%B3%80-2026-%EC%97%B0%EA%B7%B9-%ED%8C%90%EB%A7%A4%EC%95%A1-726%ED%99%98%EA%B0%91-2026
+- 1205 연말에 베토벤 〈합창〉을 연주하는 전통의 뿌리로 꼽히는 1918년 독일 공연의 주제는? → 평화와 자유: https://www.l-iz.de/kultur/musik/2019/01/Silvester-mit-Beethoven-Andris-Nelsons-dirigierte-zum-Jahreswechsel-die-9-Sinfonie-252128 , https://www.kmib.co.kr/article/20261130501785
+- 1206 2026년 스무 살에 F1 최연소 챔피언이 된 안토넬리가 데뷔 몇 주 전에야 딴 것은? → 자동차 운전면허: https://www.formula1.com/en/latest/article/antonelli-passes-driving-test-weeks-before-making-f1-debut-with-mercedes.3z4y3HkSq2cCLoH0aD7tel , https://www.newsofbahrain.com/en/article/20-year-old-prodigy-crowned-f1-champion
+- 1207 2026년 월드컵에서 경기마다 전반과 후반 중간에 3분씩 멈춘 까닭은? → 물을 마시게 하려고: https://www.mt.co.kr/world/2026/06/15/2026061508373514313 , https://www.segye.com/newsView/20260618512769
+- 1208 2026년 밝혀진, 벌거숭이두더지쥐 여왕이 다른 암컷의 번식을 막는 수단은? → 냄새: https://www.mdc-berlin.de/news/press/smell-success , https://zdnet.co.kr/view/?no=20260723162034
+- 1209 2026년 미국과 캐나다 국경 호수의 메기에서 확인된 암의 놀라운 점은? → 물고기끼리 옮는다: https://www.uvm.edu/uvmnews/news/more-parasites-tumors-vermont-scientists-discover-transmissible-cancer-catfish , https://www.sciencedaily.com/releases/2026/12/261222065129.htm
