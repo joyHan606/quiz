@@ -246,3 +246,28 @@
 ## 2026-12-28 졸음 깨는 퀴즈
 
 - 1210~1239: 널리 알려진 말장난과 논리·계산 문제라 출처 대신 풀이를 직접 확인함.
+
+## 2026-12-29
+
+- 1240 2026년 12월 만화 한 줄 유머 대결에서 사람보다 AI의 농담을 더 자주 고른 쪽은? → AI 심사위원들: https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/ , https://ai.info/news/mercor-ai-cartoon-caption-contest-study
+- 1241 2026년 12월 발표된 실험에서 AI 챗봇의 설득이 가장 잘 통한 때는? → 사람 전문가로 알았을 때: https://www.sciencedaily.com/releases/2026/12/261223070758.htm , https://www.miragenews.com/ai-persuades-more-when-mistaken-for-human-expert-1799146/
+- 1242 2026년 12월 《네이처》 연구가 논문 속에서 대량으로 찾아낸 AI의 흔적은? → 세상에 없는 참고 문헌: https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/ , https://ai.info/news/study-ai-hallucinated-citations-research-2025
+- 1243 2026년 12월 알려진 중국 판결에서 AI가 쓴 거짓 글의 책임을 진 쪽은? → 확인 없이 올린 사람: https://api3.cls.cn/share/article/2573576?app=&os=CailianpressWeb&sv=834 , https://ai.info/news/guangzhou-court-ai-generated-defamation-blogger
+- 1244 2026년 12월 구글이 제미나이가 돕지 못하게 막기 시작한 일은? → 널리 쓰는 암호 깨기: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+- 1245 엉뚱한 단서로 정답을 맞히는 AI를 빗대는 '영리한 한스'는 원래 무엇일까? → 셈을 한다던 말: https://boingboing.net/2026/07/27/clever-hans-horse.html , https://pmc.ncbi.nlm.nih.gov/articles/PMC12827554/
+- 1246 암호를 깰 양자 컴퓨터가 나오기도 전에 암호를 서둘러 바꾸는 까닭은? → 지금 훔쳐 나중에 풀까 봐: https://www.europol.europa.eu/cms/sites/default/files/documents/Harvest-now-decrypt-later.pdf , https://www.hashicorp.com/blog/harvest-now-decrypt-later-why-today-s-encrypted-data-isn-t-safe-forever
+- 1247 '이모지(emoji)'는 어디에서 온 말일까? → '그림 문자'의 일본어: https://www.sciencefriday.com/articles/the-origin-of-the-word-emoji/ , https://www.dictionary.com/articles/love-adding-emoji-dictionary
+- 1248 국회가 다음 해 예산안을 12월 2일까지 처리해야 하는 까닭은? → 헌법에 새해 30일 전이라: https://www.hankyung.com/article/2025113043961 , https://www.dailian.co.kr/news/view/1176357/
+- 1249 2026년 12월 국회가 늘린 기업구조조정촉진법의 '일몰'이란 무엇일까? → 법의 효력이 끝나는 것: https://www.etoday.co.kr/news/view/2664722 , https://www.thedailyeconomy.kr/news/articleView.html?idxno=6998 , https://www.seoul.co.kr/news/politics/2026/12/23/20261223500189
+- 1250 2026년 12월 통과된 '주가 누르기 방지법'은 대주주의 어떤 속셈을 막으려는 것일까? → 상속세를 덜 내려는 것: https://www.hankyung.com/article/2026120257737 , https://newsroom.stockplus.com/breaking-news/46025
+- 1251 2026년 연말 배당을 받으려면 기준일 31일보다 이른 28일까지 주식을 사야 했던 까닭은? → 결제에 이틀이 걸려서: https://www.etoday.co.kr/news/view/2664649 , https://www.fntimes.com/html/view.php?ud=202612280709593538141825007d_18
+- 1252 2026년에 쓰인 유행어 '딸깍'은 어떤 모습을 빗댄 말일까? → 클릭 몇 번에 끝내는 일: https://bravo.etoday.co.kr/view/atc_view/20365 , https://www.khan.co.kr/article/202506141500015
+- 1253 제야의 종처럼 33번 울린 조선 시대 새벽 종 '파루'가 알린 것은? → 통행금지가 풀린 것: https://mediahub.seoul.go.kr/archives/190744 , https://sgsg.hankyung.com/article/2010122203921
+- 1254 새해를 가장 먼저 맞는 키리바시가 1995년에 날짜 변경선을 옮긴 까닭은? → 나라 안의 날짜가 달라서: https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm , https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line
+- 1255 2026년 12월 미국 로스앤젤레스 근처 고속도로 위에 열린 큰 다리는 누구를 위한 것일까? → 퓨마 같은 야생 동물: https://www.nationalgeographic.com/environment/article/wallis-annenberg-wildlife-crossing-bridge-mountain-lions-los-angeles , https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills
+- 1256 2026년 예비문화유산이 된 산악인 김홍빈의 등반 장비가 특별한 까닭은? → 손가락 없이 쓰게 만들어서: https://zdnet.co.kr/view/?no=20261111153720 , https://www.jungannews.com/news/article.html?no=895807
+- 1257 2026년 인도네시아에서 확인된, 6만 7800년이 넘은 동굴 벽화에 남은 모양은? → 사람의 손: https://www.eurekalert.org/news-releases/1112900 , https://www.nationalgeographic.com/history/article/worlds-oldest-rock-art-indonesia-hand-stencil
+- 1258 2026년 월드컵에서 상대와 다투며 입을 가린 선수를 퇴장시킬 수 있게 한 까닭은? → 차별하는 말을 숨길까 봐: https://inside.fifa.com/organisation/media-releases/the-ifab-red-card-players-covering-mouths-to-conceal-discriminatory-behaviour , https://abcnews.com/Sports/wireStory/world-cup-refs-giving-red-cards-players-covering-134380813
+- 1259 2026년 미국 프로야구에서 타자가 판정 직후 자기 헬멧을 두드리면 무슨 뜻일까? → 볼 판정을 다시 봐 달라: https://www.mlb.com/news/abs-challenge-system-mlb-2026 , https://www.si.com/mlb/how-abs-challenge-system-works
+- 1260 탐사선 베피콜롬보가 2026년 수성 궤도에 들기까지 8년이나 걸린 까닭은? → 속도를 줄여야 해서: https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Why_does_it_take_so_long_to_get_to_Mercury , https://newsweek.com/spacecraft-reaches-mercury-after-eight-year-6-billion-mile-journey-12753502
+- 1261 2026년 12월 알려진 선충 '아우아네마'가 자라면서 몸 세포에서 버리는 것은? → 자기 DNA의 절반 이상: https://warwick.ac.uk/news/pressreleases/scientists-discover-a , https://www.sciencedaily.com/releases/2026/12/261218015837.htm
