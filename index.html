@@ -4,6 +4,7 @@
 <meta name="description" content="각자 휴대폰으로 같은 링크를 열어 동시에 겨루는 상식 퀴즈 게임">
 <meta property="og:title" content="상식 퀴즈 대결"><meta property="og:description" content="링크를 열고 이름만 적으면 바로 대결할 수 있어요.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffcf24"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/192.png"><link rel="apple-touch-icon" href="icons/180.png"><meta name="apple-mobile-web-app-title" content="상식 퀴즈">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;
@@ -48,6 +49,7 @@ input[type=text],.f{width:100%;min-height:48px;font-size:17px;border:2px solid v
 .join{display:flex;align-items:center;gap:12px;margin-top:10px}.join div{flex:1}.join button{background:var(--go);color:#fff;font-weight:700}
 .bar{display:flex;align-items:center;gap:10px;padding:10px 0;font-size:15px}.bar span{flex:1}
 .bar button{min-height:44px;font-size:14px;padding:4px 12px}
+button.study{display:block;width:100%;margin-top:12px;padding:12px 16px;border-radius:16px;text-align:left}button.study b,button.study span{display:block}button.study b{font-size:18px}button.study span{font-weight:400}
 a.study{display:block;margin-top:16px;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:var(--go);color:#fff;text-decoration:none}a.study b,a.study span{display:block}a.study b{font-size:18px}
 /* 문제 */
 .time{height:16px;border:2px solid var(--line);border-radius:9px;background:var(--card);overflow:hidden}
@@ -79,14 +81,14 @@ details li{margin-bottom:8px}
 @media(prefers-reduced-motion:no-preference){.hop svg{animation:hop .6s ease-in-out infinite alternate}@keyframes hop{to{transform:translateY(-8px)}}}
 </style></head><body>
 <main id="app"><div class="stage"><h1>상식 퀴즈 대결</h1><p>무대를 준비하고 있어요.</p></div></main>
-<script src="questions.js?v=16"></script>
+<script src="questions.js?v=17"></script>
 <script src="bank.js?b=9"></script>
-<script src="shapes.js?v=16"></script>
-<script src="world.js?v=16"></script>
-<script src="mqtt.min.js?v=16"></script>
-<script src="net.js?v=16"></script>
-<script src="config.js?v=16"></script>
-<script src="supabase.js?v=16"></script>
-<script src="member.js?v=16"></script>
-<script src="game.js?v=16"></script>
+<script src="shapes.js?v=17"></script>
+<script src="world.js?v=17"></script>
+<script src="mqtt.min.js?v=17"></script>
+<script src="net.js?v=17"></script>
+<script src="config.js?v=17"></script>
+<script src="supabase.js?v=17"></script>
+<script src="member.js?v=17"></script>
+<script src="game.js?v=17"></script>
 </body></html>

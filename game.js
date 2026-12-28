@@ -143,6 +143,18 @@ const chips=(id,list,cur,f=x=>x)=>`<div class="chips">${list.map(x=>`<button id=
 const ranked=()=>[...G.pl].sort((a,b)=>b.s-a.s||b.ok-a.ok);
 const place=(p,l)=>l.findIndex(x=>x.s===p.s&&x.ok===p.ok)+1;
 
+/* 홈 화면 바로가기: 안드로이드 크롬은 추가 창을 띄워 주고, 다른 브라우저에서는 방법을 알려 줍니다 */
+let installAsk=null,how='';
+const installed=()=>matchMedia('(display-mode: standalone)').matches||!!navigator.standalone;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installAsk=e});
+addEventListener('appinstalled',()=>{installAsk=null;how='추가했어요. 홈 화면에서 아이콘을 찾아보세요.';draw()});
+async function install(){
+  if(installAsk){const e=installAsk;installAsk=null;e.prompt();return}
+  const u=navigator.userAgent;
+  how=/KAKAOTALK|NAVER|Instagram|FBAN|FBAV|; wv\)/i.test(u)?'이 화면에서는 추가할 수 없어요. 오른쪽 메뉴에서 다른 브라우저로 연 뒤 다시 눌러 주세요.'
+    :/iPhone|iPad/.test(u)?"사파리에서 공유 버튼을 누르고 '홈 화면에 추가'를 골라 주세요."
+    :"브라우저 메뉴(⋮ 또는 ≡)를 열고 '홈 화면에 추가'를 골라 주세요.";draw()}
+
 function home(){
   const open=games().filter(g=>g.ph!=='closed'&&g.pl.length<g.n),avail=QS.filter(q=>set.cats.includes(q[1])&&playable(q)).length;
   const st=roomState==='on'?'':roomState==='wait'?'<p class="note">다른 휴대폰과 연결하는 중이에요. 잠시만 기다려 주세요.</p>':`<p class="note warn">${window.QUIZ_WEB?'다른 휴대폰과 연결하지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요. 1명 연습은 할 수 있어요.':'이 화면은 다른 휴대폰과 연결할 수 없어요. 초대받은 Claude 계정으로 로그인했는지 확인해 주세요. 1명 연습은 할 수 있어요.'}</p>`;
@@ -151,6 +163,7 @@ function home(){
   <section class="panel"><label class="t" for="name">이름</label><input type="text" id="name" maxlength="8" autocomplete="off" placeholder="8자까지" value="${esc(set.name)}">
   <fieldset><legend>캐릭터</legend><div class="picks">${CH.map((n,i)=>`<button class="pick" id="ch-${i}" data-set="ch" data-v="${i}" aria-pressed="${set.ch===i}">${face(i)}${n}</button>`).join('')}</div></fieldset></section>
   ${window.QUIZ_WEB?'<a class="study" href="study.html"><b>퀴즈 공부하기</b><span>나올 문제를 미리 보고 외워요</span></a>':''}
+  ${window.QUIZ_WEB&&!installed()?`<button class="study" id="install"><b>홈 화면에 추가</b><span>${how||'아이콘을 눌러 바로 열 수 있어요'}</span></button>`:''}
   ${window.QUIZ_MEMBER?window.QUIZ_MEMBER.panel():''}
   ${open.length?`<section class="panel"><h2>열려 있는 방</h2>${open.map(g=>`<div class="join"><div><b>${esc(g.pl[0]?.name)}의 방</b><br>${g.ph==='lobby'?'':'진행 중, '}${g.pl.length}/${g.n}명, ${g.count}문제, ${g.cats.map(c=>CATS[c]).join(', ')}</div><button data-join="${esc(g.gid)}">입장</button></div>`).join('')}</section>`:''}
   <section class="panel"><h2>새 방 만들기</h2>
@@ -234,6 +247,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dis
   else if(d.join||b.id==='make'){me.name=set.name.trim().slice(0,8)||CH[set.ch];me.ch=set.ch;msg='';
     if(d.join){me.gid=d.join;me.a=null;pub();onRoom()}else create();scrollTo(0,0)}
   else if(d.c!==undefined)answer(+d.c);
+  else if(b.id==='install')install();
   else if(b.id==='start')start();else if(b.id==='next')nextQ();
   else if(b.id==='again'){if(G.n===1)start();else{G.ph='lobby';G.pl=G.pl.filter(p=>!p.off);push()}}
   else if(b.id==='share'){const url=location.href.split('#')[0];
