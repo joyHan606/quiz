@@ -242,3 +242,7 @@
 - 1207 2026년 월드컵에서 경기마다 전반과 후반 중간에 3분씩 멈춘 까닭은? → 물을 마시게 하려고: https://www.mt.co.kr/world/2026/06/15/2026061508373514313 , https://www.segye.com/newsView/20260618512769
 - 1208 2026년 밝혀진, 벌거숭이두더지쥐 여왕이 다른 암컷의 번식을 막는 수단은? → 냄새: https://www.mdc-berlin.de/news/press/smell-success , https://zdnet.co.kr/view/?no=20260723162034
 - 1209 2026년 미국과 캐나다 국경 호수의 메기에서 확인된 암의 놀라운 점은? → 물고기끼리 옮는다: https://www.uvm.edu/uvmnews/news/more-parasites-tumors-vermont-scientists-discover-transmissible-cancer-catfish , https://www.sciencedaily.com/releases/2026/12/261222065129.htm
+
+## 2026-12-28 졸음 깨는 퀴즈
+
+- 1210~1239: 널리 알려진 말장난과 논리·계산 문제라 출처 대신 풀이를 직접 확인함.
