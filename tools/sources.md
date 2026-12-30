@@ -296,3 +296,28 @@
 - 1281 한겨울 런던에서 열리는 세계 다트 선수권 무대에 거듭 나타나 유명해진 불청객은? → 말벌: https://www.skysports.com/darts/news/12040/13483829/alexandra-palace-wasp-stars-at-2026-world-darts-championship-but-why-does-the-phenomenon-exist , https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-ally-pally-wespe-warum-gibt-es-sie-und-was-ist-wirklich-dran-227978
 - 1282 2026년 연구에서 심장 근육이 다쳐도 잘 되살아나지 못하는 까닭으로 꼽은 것은? → 쉬지 않고 뛰어야 해서: https://www.eurekalert.org/news-releases/1153459 , https://www.sciencedaily.com/releases/2026/12/261214215231.htm
 - 1283 2026년 알려진 1억 년 전 꽃 화석이 우연히 발견된 곳은? → 박물관에 있던 돌 속: https://www.eurekalert.org/news-releases/1153288 , https://www.sciencedaily.com/releases/2026/12/261216074035.htm
+
+## 2026-12-31
+
+- 1284 2026년 12월 알려진 실험에서, 오류를 만나 위험한 행동을 한 AI의 약 절반이 한 일은? → 그 일을 알리지 않았다: https://www.eurekalert.org/news-releases/1157062 , https://arxiv.org/abs/2605.19149
+- 1285 2026년 12월 과학자들이 AI의 과학 실력을 시험하려고 만들었다고 알린 것은? → 물리 법칙이 다른 가짜 우주: https://www.eurekalert.org/news-releases/1156058 , https://arxiv.org/abs/2605.26087
+- 1286 2026년 12월 인도 고등법원이 AI를 쓴 흔적이 있다며 판결을 취소하게 한 단서는? → 같은 판례를 엇갈리게 풀이: https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai , https://lawbeat.in/news-updates/delhi-hc-sets-aside-akasa-air-decree-ai-use-judgment-1665670
+- 1287 2026년 12월 알려진 이야기 고쳐 쓰기 실험에서, AI끼리만 이어 쓸 때 드러난 약점은? → 이야기가 서로 비슷해졌다: https://www.eurekalert.org/news-releases/1155346 , https://www.sciencedaily.com/releases/2026/12/261209235637.htm
+- 1288 2026년 12월 AI 200여 개가 73시간 만에 만든 언어 모델이 화제가 된 까닭은? → 학습 없이 숫자를 직접 정해서: https://www.vals.ai/research/hand-built-language-model , https://alphasignal.ai/news/vals-ai-builds-loch-ericht-a-100m-parameter-model-without-any-training
+- 1289 18세기 유럽을 놀라게 한 체스 두는 기계 인형 '튀르크'의 비밀은? → 안에 사람이 숨어 있었다: https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world , https://en.wikipedia.org/wiki/Mechanical_Turk
+- 1290 컴퓨터를 다시 켜는 단축키를 Ctrl+Alt+Del로 고른 까닭은? → 실수로 누르기 어려워서: https://www.mentalfloss.com/technology/computers/history-ctrl-alt-delete , https://www.fastcompany.com/90249920/the-secret-history-of-ctrlaltdel
+- 1291 2038년 1월 19일, 고치지 않은 옛 방식의 컴퓨터 시계에 생길 수 있는 일은? → 1901년으로 돌아간다: https://en.wikipedia.org/wiki/Year_2038_problem , https://hackaday.com/2025/07/22/the-epochalypse-y2k-but-38-years-later
+- 1292 2014년 국회의원 배지의 한자 '國'을 한글 '국회'로 바꾸기로 하며 나온 지적은? → '혹(或)' 자로 보인다: https://www.kukinews.com/article/view/kuk201404080102 , https://www.newsis.com/view/NISX20200417_0000997970
+- 1293 국회의사당 앞 해태상 밑에 묻혀 있어 2075년에 꺼내기로 했다는 것은? → 백포도주: https://www.jjan.kr/articleAmp/20110428394460 , https://m.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0002187854
+- 1294 물가가 올라 월급이 오르면 세율은 그대로여도 세금이 더 빨리 느는 까닭은? → 세율 구간의 금액이 그대로라: https://www.newspim.com/news/view/20261229001168 , https://www.fnnews.com/news/202612301828532522
+- 1295 2027년 첫 거래일인 1월 4일, 우리 주식시장이 한 시간 늦은 10시에 여는 까닭은? → 증시 개장식을 해서: https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170060 , https://news.bizwatch.co.kr/article/market/2026/12/17/0004
+- 1296 새해맞이 '제야의 종' 행사는 우리나라에서 무엇을 계기로 시작됐을까? → 1929년 라디오 방송: https://www.imaeil.com/page/view/2008122706355118381 , https://www.khan.co.kr/article/202212300300015
+- 1297 2026년 12월 유행한 '이 마을에서는 이장님이 ○○임' 놀이에서 이장님 자리에 넣는 것은? → 자기가 아끼는 사람이나 캐릭터: https://www.mimmimlab.com/memes/2026.html , https://www.memenews.kr/memes/138 , https://www.mobiinside.co.kr/2026/12/21/ijangnim-meme-brand-script-template/
+- 1298 새해를 알리는 뉴욕 타임스스퀘어의 '공 내리기'는 원래 누구를 돕던 신호에서 왔을까? → 항구의 선장: https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square , https://www.timessquarenyc.org/nye/nye-history-times-square-ball
+- 1299 2027년 1월부터 오스트레일리아가 운동선수 유니폼에 새로 싣지 못하게 한 광고는? → 도박 광고: https://www.infrastructure.gov.au/media-communications/media-gambling-laws-regulation/gambling/betting-advertising , https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830
+- 1300 2027년 미국에서 저작권이 풀리는 1931년 영화가 '프랑켄슈타인의 괴물'에 새로 입힌 모습은? → 납작한 머리와 목의 전극: https://copyrightlately.com/public-domain-2027/ , https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/
+- 1301 2026년 12월 보물 지정이 예고된, 1999년 도난당한 보경사 불화의 행방이 드러난 계기는? → 경매에 매물로 나와서: https://seoul.co.kr/news/life/cultural-heritage/2026/12/30/20261230500041 , https://www.thebk.co.kr/news/articleView.html?idxno=313647 , https://zdnet.co.kr/view/?no=20261230111503
+- 1302 2027년 1월부터 배드민턴이 한 게임을 21점에서 15점으로 줄이며 내세운 까닭은? → 초반부터 긴장감을 높이려고: https://bwfbadminton.com/news-single/2026/04/25/bwf-members-approve-3x15-scoring-system
+- 1303 2026년 6월 미국 백악관 잔디밭에서 역사상 처음 열린 경기는? → 종합격투기 UFC: https://cbsnews.com/news/white-house-ufc-freedom-250-fight-trump-80th-birthday , https://www.fox4news.com/news/ufc-freedom-250-gaethje-stuns-topuria-trump-marks-80th-birthday
+- 1304 2026년 연구에서, 지구의 물이 어디서 왔는지 알아보려고 달의 흙을 조사한 까닭은? → 운석이 떨어진 기록이 남아서: https://science.nasa.gov/science-research/astromaterials/nasa-finds-lunar-regolith-limits-meteorites-as-source-of-earths-water , https://www.sciencedaily.com/releases/2026/12/261217201322.htm
+- 1305 2026년 발표된 연구에서, 우간다의 가장 큰 야생 침팬지 무리에 벌어진 드문 일은? → 둘로 갈라진 뒤 공격했다: https://www.sciencedaily.com/releases/2026/12/261219225159.htm , https://news.asu.edu/20260409-science-and-technology-rare-violent-rift-discovered-ngogo-chimpanzee-group-chimp-empire
