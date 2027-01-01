@@ -346,3 +346,28 @@
 - 1325 프로농구가 2016년부터 12월 31일 밤늦게 '농구영신' 경기를 여는 까닭은? → 팬과 함께 새해를 맞으려고: https://www.nocutnews.co.kr/news/6270270 , https://www.newsis.com/view/NISX20250101_0003017123
 - 1326 2026년 스웨덴 연구에서 새해 결심을 한 사람들은 1년 뒤 어떻게 답했을까? → 열에 여섯쯤은 지켰다: https://www.eurekalert.org/news-releases/1156667 , https://www.sciencedaily.com/releases/2026/12/261230080910.htm
 - 1327 2026년 발표된 2억 8900만 년 전 파충류 미라가 보여 준, 우리도 쓰는 몸의 기능은? → 갈비뼈를 움직여 숨쉬기: https://www.oeb.harvard.edu/news/2026/04/oldest-breath-300-million-year-old-mummy-reveals-origins-how-amniotes-breathe , https://www.sciencedaily.com/releases/2026/04/260422044626.htm
+
+## 2027-01-02
+
+- 1328 2026년 12월 중국 최고 법원이 AI 'DABUS'를 발명자로 적은 특허 신청을 물리친 까닭은? → 발명자는 사람이어야 해서: https://ipc.court.gov.cn/zh-cn/news/view-6410.html , https://artificialinventor.com/china-supreme-peoples-court-dismisses-dabus-appeal/
+- 1329 2026년 12월 미국 정보·보안 기관들이 널리 쓰는 암호 일부를 서둘러 바꾸라고 한 까닭은? → AI가 약점을 찾아내서: https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027 , https://ailookout.news/blog/nsa-cisa-nist-ai-crypto-weaknesses-pqc-deadline/
+- 1330 2026년 12월 MIT의 AI가 초전도체에 전기를 더 많이 흘리려고 찾아낸 방법은? → 흠집을 알맞게 배치하기: https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
+- 1331 2026년 11월 발표된 실험에서, 사건 직후 퍼진 음모론을 AI 챗봇이 누그러뜨린 방법은? → 그 사람에 맞춘 근거 대기: https://news.cornell.edu/node/333983 , https://www.bostonglobe.com/2026/12/15/business/ai-conspiracy-theories-debunkbot/
+- 1332 그림 그리는 AI에게 시계를 부탁하면 자꾸 10시 10분이 나오는 까닭으로 꼽히는 것은? → 광고 사진을 많이 배워서: https://popsci.com/technology/ai-making-clocks , https://www.digitalcameraworld.com/tech/artificial-intelligence/why-are-ai-generated-images-of-clocks-always-set-to-10-past-10-i-think-i-know-the-answer
+- 1333 똑똑한 챗봇이 영어 단어 'strawberry'의 r 개수를 곧잘 틀려 화제가 된 까닭은? → 글자를 덩어리로 읽어서: https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry , https://sebastianspicker.github.io/posts/strawberry-tokenisation
+- 1334 1998년 구글이 첫 화면 로고를 처음 그림으로 꾸며 알리려던 것은? → 창업자들의 휴가: https://doodles.google/about/ , https://time.com/5679093/first-google-doodle/
+- 1335 윈도 컴퓨터의 기본 저장 장치가 A가 아니라 'C 드라이브'인 까닭은? → A와 B는 플로피 몫이라: https://askleo.com/the-curious-history-of-a-b-and-why-c-rules-the-pc/ , https://www.digitec.ch/en/page/why-c-the-story-behind-the-windows-drive-37590
+- 1336 우리나라가 2004년 법을 고쳐 선거일을 목요일에서 수요일로 옮긴 까닭은? → 연휴가 되면 투표를 덜 해서: https://www.kyeonggi.com/article/201204090449081 , https://www.ytn.co.kr/_ln/0101_202404091840033162
+- 1337 2026년 12월 31일 국회가 담배에 붙던 교육 몫 세금을 바꿔 새로 정한 쓰임은? → 소방과 서민 주거: https://www.khan.co.kr/article/202612312200001/ , https://view.asiae.co.kr/article/2026123120383875755
+- 1338 할인권을 뜻하는 '쿠폰'은 원래 무엇에서 잘라 내던 조각이었을까? → 채권: https://www.etymonline.com/word/coupon , https://en.wikipedia.org/wiki/Coupon_(finance)
+- 1339 2027년 4월부터 은행이 문을 30분 늦게 열기로 하며 고려했다는 변화는? → 휴대폰·인터넷 거래 확산: https://www.mt.co.kr/finance/2026/10/06/2026100616210066598 , https://www.newsworks.co.kr/news/articleView.html?idxno=855014
+- 1340 2027년 음력설이 한국은 2월 7일인데 중국은 하루 이른 2월 6일인 까닭은? → 시차 탓에 초하루가 갈려서: https://dev.to/ricco020/chinese-new-year-2027-is-6-february-in-beijing-but-7-february-in-seoul-computing-the-lunar-new-4dmm , https://www.gukjenews.com/news/articleView.html?idxno=3798249
+- 1341 2026년 연말 유행어 '난 여기서 이런 선택을 해버려'는 원래 누가 한 대사일까? → 자막을 고치던 예능 PD: https://www.econovill.com/news/articleView.html?idxno=763106 , https://www.memenews.kr/memes/23
+- 1342 2027년 1월 시작된 그리스의 15세 미만 소셜 미디어 금지에서 벌금을 물 수 있는 쪽은? → 소셜 미디어 회사: https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit , https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486
+- 1343 2027년 1월 1일이 에티오피아 달력으로는 아직 2019년인 까닭은? → 예수 탄생 해를 달리 셈해서: https://www.timeanddate.com/calendar/ethiopia-calendar.html , https://people.howstuffworks.com/culture-traditions/cultural-traditions/ethiopian-calendar.htm
+- 1344 2027년 서거 200주년인 베토벤, 납 중독설의 근거였던 머리카락을 유전자 검사해 보니? → 여자의 머리카락이었다: https://www.cam.ac.uk/stories/beethovens-dna-reveals-health-and-family-history-clues , https://www.eurekalert.org/news-releases/982785
+- 1345 2026년 알려진, 이집트 '왕가의 계곡' 무덤에 약 2000년 전 인도 사람이 남긴 것은? → '왔노라' 하는 이름 낙서: https://www.smithsonianmag.com/smart-news/this-traveler-from-india-graffitied-his-name-on-five-ancient-tombs-in-egypts-valley-of-the-kings-2000-years-ago-180988318/ , https://www.livescience.com/archaeology/ancient-egyptians/cikai-korran-came-here-and-saw-visitors-from-india-graffitied-dozens-of-egyptian-tombs-2-000-years-ago
+- 1346 자동차 경주 F1이 2027년 결승 거리를 305km에서 290km로 줄이기로 한 까닭은? → 연료를 더 쓰게 돼서: https://www.f1-fansite.com/f1-news/f1-commission-cuts-2027-race-distance-as-v8-debate-continues/ , https://www.motorsport.com/f1/news/why-all-f1-gps-could-be-shortened-next-season/10851980/
+- 1347 2027년 여자 월드컵에서 모든 팀이 벤치에 반드시 앉혀야 하는 사람은? → 여성 감독이나 코치: https://inside.fifa.com/organisation/fifa-council/news/fifa-council-approves-regulations-increase-female-coach-representation
+- 1348 2026년 12월 과학자들이 화성에 생명이 산다면 얇은 '이것' 밑일 수 있다고 한 것은? → 소금 껍질: https://www.eurekalert.org/news-releases/1156990 , https://www.sciencedaily.com/releases/2026/12/261230080907.htm
+- 1349 2026년 발표된 브라질의 다리 없는 양서류에 이름을 준 '마리아'는 무엇을 한 사람일까? → 숲에 나무를 심은 노예 여성: https://agencia.fapesp.br/named-maria-a-new-species-of-amphibian-pays-tribute-to-the-worlds-most-popular-name/59675 , https://www.sciencedaily.com/releases/2026/12/261216074032.htm
